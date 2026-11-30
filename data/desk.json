@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 00:34 IST",
+  "generated_at": "2026-11-30 09:31 IST",
   "nifty_oi": [
     {
       "day": "2026-11-27",
@@ -20515,6 +20515,18 @@
   ],
   "nifty_fut": [
     {
+      "day": "2026-11-30",
+      "clock": "09:30",
+      "saved_at": "2026-11-30 09:31:07",
+      "contract": "NIFTY29DEC26FUT",
+      "expiry": "2026-12-29",
+      "label": "BASELINE",
+      "lots": null,
+      "since": null,
+      "price": "Price 25,935.50",
+      "oi": "Open interest 190,159 lots"
+    },
+    {
       "day": "2026-11-27",
       "clock": "15:30",
       "saved_at": "2026-11-27 15:31:17",
@@ -21548,6 +21560,18 @@
     }
   ],
   "sensex_fut": [
+    {
+      "day": "2026-11-30",
+      "clock": "09:30",
+      "saved_at": "2026-11-30 09:31:09",
+      "contract": "SENSEX26DECFUT",
+      "expiry": "2026-12-31",
+      "label": "BASELINE",
+      "lots": null,
+      "since": null,
+      "price": "Price 84,559.80",
+      "oi": "Open interest 1,661 lots"
+    },
     {
       "day": "2026-11-27",
       "clock": "15:30",
@@ -23435,32 +23459,5 @@
       "summary": "No position. BankNifty 64.4% is outside base 20/80 and filler 30/70. Sensex 44.1% is outside base 20/80 and filler 30/70. Nifty 55.9% is outside base 10/90 and filler 30/70."
     }
   },
-  "fut_days": [
-    {
-      "name": "NIFTY",
-      "day": "2026-11-27",
-      "label": "LONG UNWIND",
-      "lines": [
-        "NIFTY FUT DAY \u2014 27 Nov 2026 15:31",
-        "NIFTY29DEC26FUT  expiry 2026-12-29",
-        "2026-11-27 09:31:16 \u2192 2026-11-27 15:31:17  LONG UNWIND",
-        "Lots 192,774 \u2192 192,144  (-630, -0.33%)",
-        "Price 25,912.70 \u2192 25,693.60  (-219.10)",
-        "Whole session. Futures price and futures open interest."
-      ]
-    },
-    {
-      "name": "SENSEX",
-      "day": "2026-11-27",
-      "label": "SHORT BUILDUP",
-      "lines": [
-        "SENSEX FUT DAY \u2014 27 Nov 2026 15:31",
-        "SENSEX26DECFUT  expiry 2026-12-31",
-        "2026-11-27 09:31:17 \u2192 2026-11-27 15:31:18  SHORT BUILDUP",
-        "Lots 1,698 \u2192 1,719  (+21, +1.24%)",
-        "Price 84,493.90 \u2192 83,821.90  (-672.00)",
-        "Whole session. Futures price and futures open interest."
-      ]
-    }
-  ]
+  "fut_days": []
 }
