@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 11:08 IST",
+  "generated_at": "2026-12-01 11:11 IST",
   "nifty_oi": [
     {
       "day": "2026-12-01",
@@ -13469,28 +13469,28 @@
     {
       "day": "2026-12-01",
       "clock": "11:00",
-      "saved_at": "2026-12-01 11:08:32",
+      "saved_at": "2026-12-01 11:11:29",
       "expiry": "2026-12-03",
       "atm": "84,400",
       "lot_size": 20,
-      "compared_to": "2026-12-01 10:46:51",
-      "totals": "This interval  CE BUY 0 / WRITE 19,632   PE BUY 8,501 / WRITE 0  (lots)",
+      "compared_to": "2026-12-01 10:40:36",
+      "totals": "This interval  CE BUY 0 / WRITE 20,509   PE BUY 14,520 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
           "label": "ITM2",
           "strike": "84,200",
           "call": {
-            "label": "WRITE",
-            "lots": "+1,701",
-            "prem": "620.10",
-            "dprem": "-33.30"
+            "label": "n/a",
+            "lots": null,
+            "prem": "608.10",
+            "dprem": null
           },
           "put": {
-            "label": "SHORT COVER",
-            "lots": "-343",
-            "prem": "415.90",
-            "dprem": "+22.05"
+            "label": "n/a",
+            "lots": null,
+            "prem": "425.60",
+            "dprem": null
           }
         },
         {
@@ -13498,15 +13498,15 @@
           "strike": "84,300",
           "call": {
             "label": "WRITE",
-            "lots": "+2,345",
-            "prem": "563.30",
-            "dprem": "-36.05"
+            "lots": "+2,333",
+            "prem": "553.50",
+            "dprem": "-66.00"
           },
           "put": {
             "label": "BUY",
-            "lots": "+4,585",
-            "prem": "460.25",
-            "dprem": "+24.50"
+            "lots": "+5,537",
+            "prem": "470.45",
+            "dprem": "+57.20"
           }
         },
         {
@@ -13514,15 +13514,15 @@
           "strike": "84,400",
           "call": {
             "label": "WRITE",
-            "lots": "+7,147",
-            "prem": "512.70",
-            "dprem": "-31.55"
+            "lots": "+7,536",
+            "prem": "504.65",
+            "dprem": "-58.95"
           },
           "put": {
             "label": "BUY",
-            "lots": "+3,916",
-            "prem": "508.20",
-            "dprem": "+26.30"
+            "lots": "+5,752",
+            "prem": "521.10",
+            "dprem": "+63.00"
           }
         },
         {
@@ -13530,15 +13530,15 @@
           "strike": "84,500",
           "call": {
             "label": "WRITE",
-            "lots": "+8,028",
-            "prem": "464.45",
-            "dprem": "-30.50"
+            "lots": "+9,525",
+            "prem": "457.00",
+            "dprem": "-56.05"
           },
           "put": {
-            "label": "SHORT COVER",
-            "lots": "-937",
-            "prem": "560.95",
-            "dprem": "+29.70"
+            "label": "BUY",
+            "lots": "+3,231",
+            "prem": "571.60",
+            "dprem": "+64.95"
           }
         },
         {
@@ -13546,15 +13546,15 @@
           "strike": "84,600",
           "call": {
             "label": "WRITE",
-            "lots": "+411",
-            "prem": "417.60",
-            "dprem": "-30.50"
+            "lots": "+1,115",
+            "prem": "411.10",
+            "dprem": "-53.60"
           },
           "put": {
             "label": "SHORT COVER",
-            "lots": "-722",
-            "prem": "617.00",
-            "dprem": "+31.65"
+            "lots": "-183",
+            "prem": "630.40",
+            "dprem": "+69.80"
           }
         }
       ]
@@ -30532,5 +30532,32 @@
       "summary": "No position. Option-buy takes a base rank only. BankNifty 45.8% is outside base 20/80 and filler 30/70. Sensex 54.2% is outside base 20/80 and filler 30/70. Nifty 72.9% is a filler Sell."
     }
   },
-  "fut_days": []
+  "fut_days": [
+    {
+      "name": "NIFTY",
+      "day": "2026-11-30",
+      "label": "LONG BUILDUP",
+      "lines": [
+        "NIFTY FUT DAY \u2014 30 Nov 2026 15:31",
+        "NIFTY29DEC26FUT  expiry 2026-12-29",
+        "2026-11-30 09:31:07 \u2192 2026-11-30 15:31:10  LONG BUILDUP",
+        "Lots 190,159 \u2192 193,534  (+3,375, +1.77%)",
+        "Price 25,935.50 \u2192 26,153.10  (+217.60)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    },
+    {
+      "name": "SENSEX",
+      "day": "2026-11-30",
+      "label": "LONG BUILDUP",
+      "lines": [
+        "SENSEX FUT DAY \u2014 30 Nov 2026 15:31",
+        "SENSEX26DECFUT  expiry 2026-12-31",
+        "2026-11-30 09:31:09 \u2192 2026-11-30 15:31:10  LONG BUILDUP",
+        "Lots 1,661 \u2192 1,820  (+159, +9.57%)",
+        "Price 84,559.80 \u2192 85,255.35  (+695.55)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    }
+  ]
 }
