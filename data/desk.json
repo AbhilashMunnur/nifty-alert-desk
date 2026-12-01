@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 15:14 IST",
+  "generated_at": "2026-12-01 15:16 IST",
   "nifty_oi": [
     {
       "day": "2026-12-01",
@@ -31724,6 +31724,18 @@
   "nifty_fut": [
     {
       "day": "2026-12-01",
+      "clock": "15:15",
+      "saved_at": "2026-12-01 15:16:09",
+      "contract": "NIFTY29DEC26FUT",
+      "expiry": "2026-12-29",
+      "label": "NEW BUYING",
+      "lots": "479 lots",
+      "since": "2026-12-01 15:01:06",
+      "price": "Price 26,076.00 \u2192 26,108.00  (+32.00)",
+      "oi": "Open interest 194,874 \u2192 195,353 lots"
+    },
+    {
+      "day": "2026-12-01",
       "clock": "15:00",
       "saved_at": "2026-12-01 15:01:06",
       "contract": "NIFTY29DEC26FUT",
@@ -33308,6 +33320,18 @@
     }
   ],
   "sensex_fut": [
+    {
+      "day": "2026-12-01",
+      "clock": "15:15",
+      "saved_at": "2026-12-01 15:16:09",
+      "contract": "SENSEX26DECFUT",
+      "expiry": "2026-12-31",
+      "label": "SHORT COVERING",
+      "lots": "47 lots",
+      "since": "2026-12-01 15:01:06",
+      "price": "Price 85,065.05 \u2192 85,243.80  (+178.75)",
+      "oi": "Open interest 1,855 \u2192 1,808 lots"
+    },
     {
       "day": "2026-12-01",
       "clock": "15:00",
@@ -34900,7 +34924,7 @@
     "starting_capital": 100000000.0,
     "capital": 160160580.9,
     "realised": 60160580.9,
-    "updated_at": "2026-12-01 15:13:19",
+    "updated_at": "2026-12-01 15:00:52",
     "flat": true,
     "open": null,
     "rows": [
@@ -35753,32 +35777,32 @@
   },
   "paper_decision": {
     "day": "2026-12-01",
-    "checked_at": "2026-12-01 14:11:07",
+    "checked_at": "2026-12-01 14:15:44",
     "scripts": [
       {
         "script": "BANKNIFTY",
-        "spot": 64281.5,
-        "pcr": 0.8502,
-        "rank": 0.4915,
+        "spot": 64289.0,
+        "pcr": 0.843,
+        "rank": 0.4746,
         "tier": "",
         "side": "",
         "expiry": "2026-12-29",
-        "reason": "BankNifty 49.1% is outside base 20/80 and filler 30/70."
+        "reason": "BankNifty 47.5% is outside base 20/80 and filler 30/70."
       },
       {
         "script": "SENSEX",
-        "spot": 84403.68,
-        "pcr": 0.8105,
-        "rank": 0.3559,
+        "spot": 84454.58,
+        "pcr": 0.7435,
+        "rank": 0.322,
         "tier": "",
         "side": "",
         "expiry": "2026-12-03",
-        "reason": "Sensex 35.6% is outside base 20/80 and filler 30/70."
+        "reason": "Sensex 32.2% is outside base 20/80 and filler 30/70."
       },
       {
         "script": "NIFTY",
-        "spot": 25897.65,
-        "pcr": 0.792,
+        "spot": 25911.7,
+        "pcr": 0.7871,
         "rank": 0.4576,
         "tier": "",
         "side": "",
@@ -35788,12 +35812,39 @@
     ],
     "synthetic": {
       "taken": false,
-      "summary": "No position. BankNifty 49.1% is outside base 20/80 and filler 30/70. Sensex 35.6% is outside base 20/80 and filler 30/70. Nifty 45.8% is outside base 10/90 and filler 30/70."
+      "summary": "No position. BankNifty 47.5% is outside base 20/80 and filler 30/70. Sensex 32.2% is outside base 20/80 and filler 30/70. Nifty 45.8% is outside base 10/90 and filler 30/70."
     },
     "option_buy": {
       "taken": false,
-      "summary": "No position. BankNifty 49.1% is outside base 20/80 and filler 30/70. Sensex 35.6% is outside base 20/80 and filler 30/70. Nifty 45.8% is outside base 10/90 and filler 30/70."
+      "summary": "No position. BankNifty 47.5% is outside base 20/80 and filler 30/70. Sensex 32.2% is outside base 20/80 and filler 30/70. Nifty 45.8% is outside base 10/90 and filler 30/70."
     }
   },
-  "fut_days": []
+  "fut_days": [
+    {
+      "name": "NIFTY",
+      "day": "2026-12-01",
+      "label": "SHORT BUILDUP",
+      "lines": [
+        "NIFTY FUT DAY \u2014 01 Dec 2026 15:16",
+        "NIFTY29DEC26FUT  expiry 2026-12-29",
+        "2026-12-01 09:45:58 \u2192 2026-12-01 15:16:09  SHORT BUILDUP",
+        "Lots 191,264 \u2192 195,353  (+4,089, +2.14%)",
+        "Price 26,126.00 \u2192 26,108.00  (-18.00)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    },
+    {
+      "name": "SENSEX",
+      "day": "2026-12-01",
+      "label": "LONG UNWIND",
+      "lines": [
+        "SENSEX FUT DAY \u2014 01 Dec 2026 15:16",
+        "SENSEX26DECFUT  expiry 2026-12-31",
+        "2026-12-01 09:45:58 \u2192 2026-12-01 15:16:09  LONG UNWIND",
+        "Lots 1,880 \u2192 1,808  (-72, -3.83%)",
+        "Price 85,249.30 \u2192 85,243.80  (-5.50)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    }
+  ]
 }
