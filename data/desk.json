@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 10:40 IST",
+  "generated_at": "2026-12-01 10:46 IST",
   "nifty_oi": [
     {
       "day": "2026-12-01",
@@ -26468,6 +26468,18 @@
   "nifty_fut": [
     {
       "day": "2026-12-01",
+      "clock": "10:45",
+      "saved_at": "2026-12-01 10:46:15",
+      "contract": "NIFTY29DEC26FUT",
+      "expiry": "2026-12-29",
+      "label": "SHORT COVERING",
+      "lots": "108 lots",
+      "since": "2026-12-01 10:31:13",
+      "price": "Price 26,024.80 \u2192 26,035.00  (+10.20)",
+      "oi": "Open interest 192,212 \u2192 192,104 lots"
+    },
+    {
+      "day": "2026-12-01",
       "clock": "10:30",
       "saved_at": "2026-12-01 10:31:13",
       "contract": "NIFTY29DEC26FUT",
@@ -27836,6 +27848,18 @@
     }
   ],
   "sensex_fut": [
+    {
+      "day": "2026-12-01",
+      "clock": "10:45",
+      "saved_at": "2026-12-01 10:46:16",
+      "contract": "SENSEX26DECFUT",
+      "expiry": "2026-12-31",
+      "label": "SHORT COVERING",
+      "lots": "3 lots",
+      "since": "2026-12-01 10:31:13",
+      "price": "Price 84,820.00 \u2192 84,895.40  (+75.40)",
+      "oi": "Open interest 1,900 \u2192 1,897 lots"
+    },
     {
       "day": "2026-12-01",
       "clock": "10:30",
@@ -30112,32 +30136,5 @@
       "summary": "No position. Option-buy takes a base rank only. BankNifty 45.8% is outside base 20/80 and filler 30/70. Sensex 54.2% is outside base 20/80 and filler 30/70. Nifty 72.9% is a filler Sell."
     }
   },
-  "fut_days": [
-    {
-      "name": "NIFTY",
-      "day": "2026-11-30",
-      "label": "LONG BUILDUP",
-      "lines": [
-        "NIFTY FUT DAY \u2014 30 Nov 2026 15:31",
-        "NIFTY29DEC26FUT  expiry 2026-12-29",
-        "2026-11-30 09:31:07 \u2192 2026-11-30 15:31:10  LONG BUILDUP",
-        "Lots 190,159 \u2192 193,534  (+3,375, +1.77%)",
-        "Price 25,935.50 \u2192 26,153.10  (+217.60)",
-        "Whole session. Futures price and futures open interest."
-      ]
-    },
-    {
-      "name": "SENSEX",
-      "day": "2026-11-30",
-      "label": "LONG BUILDUP",
-      "lines": [
-        "SENSEX FUT DAY \u2014 30 Nov 2026 15:31",
-        "SENSEX26DECFUT  expiry 2026-12-31",
-        "2026-11-30 09:31:09 \u2192 2026-11-30 15:31:10  LONG BUILDUP",
-        "Lots 1,661 \u2192 1,820  (+159, +9.57%)",
-        "Price 84,559.80 \u2192 85,255.35  (+695.55)",
-        "Whole session. Futures price and futures open interest."
-      ]
-    }
-  ]
+  "fut_days": []
 }
