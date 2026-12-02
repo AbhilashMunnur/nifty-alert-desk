@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 09:47 IST",
+  "generated_at": "2026-12-02 10:01 IST",
   "nifty_oi": [
     {
       "day": "2026-12-02",
@@ -8,8 +8,8 @@
       "expiry": "2026-12-08",
       "atm": "25,650",
       "lot_size": 65,
-      "compared_to": "2026-12-02 09:41:34",
-      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 6,851  (lots)",
+      "compared_to": "2026-12-02 09:44:35",
+      "totals": "This interval  CE BUY 914 / WRITE 0   PE BUY 0 / WRITE 926  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -17,15 +17,15 @@
           "strike": "25,550",
           "call": {
             "label": "OI BUILD",
-            "lots": "+317",
+            "lots": "+238",
             "prem": "282.00",
-            "dprem": "+1.25"
+            "dprem": "+2.70"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+2,021",
+            "lots": "+926",
             "prem": "149.70",
-            "dprem": "-2.80"
+            "dprem": "-2.55"
           }
         },
         {
@@ -33,15 +33,15 @@
           "strike": "25,600",
           "call": {
             "label": "OI BUILD",
-            "lots": "+1,747",
+            "lots": "+1,613",
             "prem": "253.65",
-            "dprem": "+2.65"
+            "dprem": "+2.15"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+2,482",
+            "label": "OI BUILD",
+            "lots": "+1,371",
             "prem": "170.75",
-            "dprem": "-3.10"
+            "dprem": "-2.25"
           }
         },
         {
@@ -49,15 +49,15 @@
           "strike": "25,650",
           "call": {
             "label": "OI BUILD",
-            "lots": "+4,650",
+            "lots": "+2,934",
             "prem": "227.00",
-            "dprem": "+2.60"
+            "dprem": "+2.90"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+2,348",
+            "label": "OI BUILD",
+            "lots": "+1,167",
             "prem": "194.10",
-            "dprem": "-3.70"
+            "dprem": "-2.60"
           }
         },
         {
@@ -65,31 +65,31 @@
           "strike": "25,700",
           "call": {
             "label": "OI BUILD",
-            "lots": "+7,019",
+            "lots": "+5,014",
             "prem": "202.00",
-            "dprem": "+2.05"
+            "dprem": "+2.25"
           },
           "put": {
             "label": "OI BUILD",
-            "lots": "+1,060",
+            "lots": "+328",
             "prem": "218.70",
-            "dprem": "-3.30"
+            "dprem": "-3.05"
           }
         },
         {
           "label": "OTM2",
           "strike": "25,750",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+1,537",
+            "label": "BUY",
+            "lots": "+914",
             "prem": "178.80",
-            "dprem": "+2.25"
+            "dprem": "+3.05"
           },
           "put": {
-            "label": "OI FALL",
-            "lots": "-473",
+            "label": "LONG EXIT",
+            "lots": "-261",
             "prem": "246.65",
-            "dprem": "-2.55"
+            "dprem": "-4.40"
           }
         }
       ]
@@ -33864,6 +33864,18 @@
   "nifty_fut": [
     {
       "day": "2026-12-02",
+      "clock": "10:00",
+      "saved_at": "2026-12-02 10:01:10",
+      "contract": "NIFTY29DEC26FUT",
+      "expiry": "2026-12-29",
+      "label": "NEW SELLING",
+      "lots": "571 lots",
+      "since": "2026-12-02 09:45:59",
+      "price": "Price 25,765.00 \u2192 25,725.20  (-39.80)",
+      "oi": "Open interest 188,614 \u2192 189,185 lots"
+    },
+    {
+      "day": "2026-12-02",
       "clock": "09:45",
       "saved_at": "2026-12-02 09:45:59",
       "contract": "NIFTY29DEC26FUT",
@@ -35496,6 +35508,18 @@
     }
   ],
   "sensex_fut": [
+    {
+      "day": "2026-12-02",
+      "clock": "10:00",
+      "saved_at": "2026-12-02 10:01:11",
+      "contract": "SENSEX26DECFUT",
+      "expiry": "2026-12-31",
+      "label": "NEW SELLING",
+      "lots": "12 lots",
+      "since": "2026-12-02 09:46:00",
+      "price": "Price 84,117.55 \u2192 83,950.00  (-167.55)",
+      "oi": "Open interest 1,792 \u2192 1,804 lots"
+    },
     {
       "day": "2026-12-02",
       "clock": "09:45",
