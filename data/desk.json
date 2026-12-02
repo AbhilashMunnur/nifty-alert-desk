@@ -37584,6 +37584,18 @@
   "nifty_fut": [
     {
       "day": "2026-12-02",
+      "clock": "15:00",
+      "saved_at": "2026-12-02 15:01:19",
+      "contract": "NIFTY29DEC26FUT",
+      "expiry": "2026-12-29",
+      "label": "NEW SELLING",
+      "lots": "203 lots",
+      "since": "2026-12-02 14:46:02",
+      "price": "Price 25,774.00 \u2192 25,727.40  (-46.60)",
+      "oi": "Open interest 190,295 \u2192 190,498 lots"
+    },
+    {
+      "day": "2026-12-02",
       "clock": "14:45",
       "saved_at": "2026-12-02 14:46:02",
       "contract": "NIFTY29DEC26FUT",
@@ -39444,6 +39456,18 @@
     }
   ],
   "sensex_fut": [
+    {
+      "day": "2026-12-02",
+      "clock": "15:00",
+      "saved_at": "2026-12-02 15:01:20",
+      "contract": "SENSEX26DECFUT",
+      "expiry": "2026-12-31",
+      "label": "LONG EXIT",
+      "lots": "28 lots",
+      "since": "2026-12-02 14:46:02",
+      "price": "Price 84,104.35 \u2192 83,976.15  (-128.20)",
+      "oi": "Open interest 1,895 \u2192 1,867 lots"
+    },
     {
       "day": "2026-12-02",
       "clock": "14:45",
@@ -42234,5 +42258,32 @@
     }
   },
   "intraday_decision": null,
-  "fut_days": []
+  "fut_days": [
+    {
+      "name": "NIFTY",
+      "day": "2026-12-02",
+      "label": "SHORT BUILDUP",
+      "lines": [
+        "NIFTY FUT DAY \u2014 02 Dec 2026 15:01",
+        "NIFTY29DEC26FUT  expiry 2026-12-29",
+        "2026-12-02 09:31:13 \u2192 2026-12-02 15:01:19  SHORT BUILDUP",
+        "Lots 187,029 \u2192 190,498  (+3,469, +1.85%)",
+        "Price 25,760.00 \u2192 25,727.40  (-32.60)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    },
+    {
+      "name": "SENSEX",
+      "day": "2026-12-02",
+      "label": "SHORT BUILDUP",
+      "lines": [
+        "SENSEX FUT DAY \u2014 02 Dec 2026 15:01",
+        "SENSEX26DECFUT  expiry 2026-12-31",
+        "2026-12-02 09:31:14 \u2192 2026-12-02 15:01:20  SHORT BUILDUP",
+        "Lots 1,803 \u2192 1,867  (+64, +3.55%)",
+        "Price 84,085.00 \u2192 83,976.15  (-108.85)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    }
+  ]
 }
