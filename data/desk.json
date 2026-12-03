@@ -1,6 +1,448 @@
 {
-  "generated_at": "2026-12-03 15:16 IST",
+  "generated_at": "2026-12-03 15:17 IST",
   "nifty_oi": [
+    {
+      "day": "2026-12-03",
+      "clock": "15:15",
+      "saved_at": "2026-12-03 15:16:37",
+      "expiry": "2026-12-08",
+      "atm": "25,600",
+      "lot_size": 65,
+      "compared_to": "2026-12-03 15:01:12",
+      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 12,139  (lots)",
+      "baseline": false,
+      "strikes": [
+        {
+          "label": "ITM6",
+          "strike": "25,300",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-328",
+            "prem": "446.50",
+            "dprem": "+40.40"
+          },
+          "put": {
+            "label": "WRITE",
+            "lots": "+4,414",
+            "prem": "38.90",
+            "dprem": "-14.40"
+          }
+        },
+        {
+          "label": "ITM5",
+          "strike": "25,350",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-198",
+            "prem": "401.55",
+            "dprem": "+35.45"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-582",
+            "prem": "47.85",
+            "dprem": "-16.65"
+          }
+        },
+        {
+          "label": "ITM4",
+          "strike": "25,400",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-308",
+            "prem": "366.00",
+            "dprem": "+40.05"
+          },
+          "put": {
+            "label": "WRITE",
+            "lots": "+7,725",
+            "prem": "57.75",
+            "dprem": "-19.65"
+          }
+        },
+        {
+          "label": "ITM3",
+          "strike": "25,450",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-1,052",
+            "prem": "328.15",
+            "dprem": "+35.80"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-1,238",
+            "prem": "69.80",
+            "dprem": "-22.85"
+          }
+        },
+        {
+          "label": "ITM2",
+          "strike": "25,500",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-3,499",
+            "prem": "291.60",
+            "dprem": "+34.15"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-1,873",
+            "prem": "84.35",
+            "dprem": "-25.25"
+          }
+        },
+        {
+          "label": "ITM1",
+          "strike": "25,550",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-4,166",
+            "prem": "259.00",
+            "dprem": "+31.55"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-4,674",
+            "prem": "100.75",
+            "dprem": "-27.95"
+          }
+        },
+        {
+          "label": "ATM",
+          "strike": "25,600",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-16,572",
+            "prem": "227.00",
+            "dprem": "+27.80"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-5,730",
+            "prem": "119.50",
+            "dprem": "-30.70"
+          }
+        },
+        {
+          "label": "OTM1",
+          "strike": "25,650",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-4,211",
+            "prem": "197.85",
+            "dprem": "+25.30"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-5,447",
+            "prem": "139.75",
+            "dprem": "-33.85"
+          }
+        },
+        {
+          "label": "OTM2",
+          "strike": "25,700",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-7,102",
+            "prem": "171.00",
+            "dprem": "+22.75"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-2,504",
+            "prem": "163.25",
+            "dprem": "-35.65"
+          }
+        },
+        {
+          "label": "OTM3",
+          "strike": "25,750",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-2,736",
+            "prem": "147.10",
+            "dprem": "+20.30"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-395",
+            "prem": "189.05",
+            "dprem": "-38.80"
+          }
+        },
+        {
+          "label": "OTM4",
+          "strike": "25,800",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-8,233",
+            "prem": "125.80",
+            "dprem": "+18.00"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-2,489",
+            "prem": "217.55",
+            "dprem": "-40.85"
+          }
+        },
+        {
+          "label": "OTM5",
+          "strike": "25,850",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-3,999",
+            "prem": "106.40",
+            "dprem": "+15.60"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-384",
+            "prem": "248.15",
+            "dprem": "-42.60"
+          }
+        },
+        {
+          "label": "OTM6",
+          "strike": "25,900",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-1,471",
+            "prem": "89.55",
+            "dprem": "+13.45"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-1,181",
+            "prem": "280.00",
+            "dprem": "-46.00"
+          }
+        }
+      ],
+      "since_1430": {
+        "day": "2026-12-03",
+        "clock": "15:15",
+        "saved_at": "2026-12-03 15:16:37",
+        "expiry": "2026-12-08",
+        "atm": "25,600",
+        "lot_size": 65,
+        "compared_to": "2026-12-03 14:31:38",
+        "totals": "Since 14:30  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 11,860  (lots)",
+        "baseline": false,
+        "strikes": [
+          {
+            "label": "ITM6",
+            "strike": "25,300",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-82",
+              "prem": "446.50",
+              "dprem": "+2.20"
+            },
+            "put": {
+              "label": "WRITE",
+              "lots": "+4,405",
+              "prem": "38.90",
+              "dprem": "-5.30"
+            }
+          },
+          {
+            "label": "ITM5",
+            "strike": "25,350",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-214",
+              "prem": "401.55",
+              "dprem": "+1.75"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-375",
+              "prem": "47.85",
+              "dprem": "-5.70"
+            }
+          },
+          {
+            "label": "ITM4",
+            "strike": "25,400",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-339",
+              "prem": "366.00",
+              "dprem": "+2.55"
+            },
+            "put": {
+              "label": "WRITE",
+              "lots": "+7,455",
+              "prem": "57.75",
+              "dprem": "-6.40"
+            }
+          },
+          {
+            "label": "ITM3",
+            "strike": "25,450",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-902",
+              "prem": "328.15",
+              "dprem": "+0.75"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-3,252",
+              "prem": "69.80",
+              "dprem": "-7.10"
+            }
+          },
+          {
+            "label": "ITM2",
+            "strike": "25,500",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-4,314",
+              "prem": "291.60",
+              "dprem": "+1.05"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-14,075",
+              "prem": "84.35",
+              "dprem": "-6.70"
+            }
+          },
+          {
+            "label": "ITM1",
+            "strike": "25,550",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-3,590",
+              "prem": "259.00",
+              "dprem": "+1.30"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-8,092",
+              "prem": "100.75",
+              "dprem": "-6.50"
+            }
+          },
+          {
+            "label": "ATM",
+            "strike": "25,600",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-17,188",
+              "prem": "227.00",
+              "dprem": "+1.35"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-15,761",
+              "prem": "119.50",
+              "dprem": "-6.10"
+            }
+          },
+          {
+            "label": "OTM1",
+            "strike": "25,650",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-6,685",
+              "prem": "197.85",
+              "dprem": "+1.30"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-10,238",
+              "prem": "139.75",
+              "dprem": "-6.65"
+            }
+          },
+          {
+            "label": "OTM2",
+            "strike": "25,700",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-9,483",
+              "prem": "171.00",
+              "dprem": "+1.10"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-6,975",
+              "prem": "163.25",
+              "dprem": "-6.45"
+            }
+          },
+          {
+            "label": "OTM3",
+            "strike": "25,750",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-4,608",
+              "prem": "147.10",
+              "dprem": "+1.20"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-2,102",
+              "prem": "189.05",
+              "dprem": "-6.55"
+            }
+          },
+          {
+            "label": "OTM4",
+            "strike": "25,800",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-15,953",
+              "prem": "125.80",
+              "dprem": "+1.50"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-6,270",
+              "prem": "217.55",
+              "dprem": "-5.90"
+            }
+          },
+          {
+            "label": "OTM5",
+            "strike": "25,850",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-4,278",
+              "prem": "106.40",
+              "dprem": "+1.70"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-1,043",
+              "prem": "248.15",
+              "dprem": "-5.35"
+            }
+          },
+          {
+            "label": "OTM6",
+            "strike": "25,900",
+            "call": {
+              "label": "OI FALL",
+              "lots": "-6,688",
+              "prem": "89.55",
+              "dprem": "+1.90"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-3,646",
+              "prem": "280.00",
+              "dprem": "-6.90"
+            }
+          }
+        ]
+      }
+    },
     {
       "day": "2026-12-03",
       "clock": "15:00",
@@ -22047,6 +22489,448 @@
     }
   ],
   "sensex_oi": [
+    {
+      "day": "2026-12-03",
+      "clock": "15:15",
+      "saved_at": "2026-12-03 15:17:12",
+      "expiry": "2026-12-03",
+      "atm": "83,500",
+      "lot_size": 20,
+      "compared_to": "2026-12-03 15:02:32",
+      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 250,544  (lots)",
+      "baseline": false,
+      "strikes": [
+        {
+          "label": "ITM6",
+          "strike": "82,900",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-2,212",
+            "prem": "481.50",
+            "dprem": "+95.10"
+          },
+          "put": {
+            "label": "OI FALL",
+            "lots": "-40,933",
+            "prem": "3.95",
+            "dprem": "-1.50"
+          }
+        },
+        {
+          "label": "ITM5",
+          "strike": "83,000",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-14,299",
+            "prem": "383.80",
+            "dprem": "+91.20"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-136,296",
+            "prem": "5.70",
+            "dprem": "-5.20"
+          }
+        },
+        {
+          "label": "ITM4",
+          "strike": "83,100",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-11,553",
+            "prem": "283.10",
+            "dprem": "+78.45"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-49,721",
+            "prem": "7.60",
+            "dprem": "-14.05"
+          }
+        },
+        {
+          "label": "ITM3",
+          "strike": "83,200",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-51,590",
+            "prem": "191.90",
+            "dprem": "+66.55"
+          },
+          "put": {
+            "label": "WRITE",
+            "lots": "+22,142",
+            "prem": "13.65",
+            "dprem": "-30.90"
+          }
+        },
+        {
+          "label": "ITM2",
+          "strike": "83,300",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-138,100",
+            "prem": "108.20",
+            "dprem": "+38.95"
+          },
+          "put": {
+            "label": "WRITE",
+            "lots": "+87,086",
+            "prem": "31.65",
+            "dprem": "-54.70"
+          }
+        },
+        {
+          "label": "ITM1",
+          "strike": "83,400",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-87,550",
+            "prem": "48.20",
+            "dprem": "+15.20"
+          },
+          "put": {
+            "label": "WRITE",
+            "lots": "+96,550",
+            "prem": "71.05",
+            "dprem": "-80.50"
+          }
+        },
+        {
+          "label": "ATM",
+          "strike": "83,500",
+          "call": {
+            "label": "OI FALL",
+            "lots": "-36,565",
+            "prem": "17.65",
+            "dprem": "+1.95"
+          },
+          "put": {
+            "label": "WRITE",
+            "lots": "+33,898",
+            "prem": "141.30",
+            "dprem": "-91.55"
+          }
+        },
+        {
+          "label": "OTM1",
+          "strike": "83,600",
+          "call": {
+            "label": "OI BUILD",
+            "lots": "+10,251",
+            "prem": "6.60",
+            "dprem": "-0.65"
+          },
+          "put": {
+            "label": "WRITE",
+            "lots": "+10,622",
+            "prem": "228.55",
+            "dprem": "-94.90"
+          }
+        },
+        {
+          "label": "OTM2",
+          "strike": "83,700",
+          "call": {
+            "label": "OI FALL",
+            "lots": "-14,577",
+            "prem": "3.20",
+            "dprem": "-0.75"
+          },
+          "put": {
+            "label": "WRITE",
+            "lots": "+173",
+            "prem": "325.45",
+            "dprem": "-96.70"
+          }
+        },
+        {
+          "label": "OTM3",
+          "strike": "83,800",
+          "call": {
+            "label": "OI BUILD",
+            "lots": "+1,010",
+            "prem": "2.35",
+            "dprem": "-0.75"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-629",
+            "prem": "424.95",
+            "dprem": "-94.60"
+          }
+        },
+        {
+          "label": "OTM4",
+          "strike": "83,900",
+          "call": {
+            "label": "OI FALL",
+            "lots": "-7,526",
+            "prem": "1.85",
+            "dprem": "-0.45"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-809",
+            "prem": "525.60",
+            "dprem": "-97.85"
+          }
+        },
+        {
+          "label": "OTM5",
+          "strike": "84,000",
+          "call": {
+            "label": "OI FALL",
+            "lots": "-31,217",
+            "prem": "1.65",
+            "dprem": "-0.45"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-233",
+            "prem": "622.25",
+            "dprem": "-99.50"
+          }
+        },
+        {
+          "label": "OTM6",
+          "strike": "84,100",
+          "call": {
+            "label": "OI FALL",
+            "lots": "-7,748",
+            "prem": "1.35",
+            "dprem": "-0.35"
+          },
+          "put": {
+            "label": "WRITE",
+            "lots": "+73",
+            "prem": "721.35",
+            "dprem": "-102.70"
+          }
+        }
+      ],
+      "since_1430": {
+        "day": "2026-12-03",
+        "clock": "15:15",
+        "saved_at": "2026-12-03 15:17:12",
+        "expiry": "2026-12-03",
+        "atm": "83,500",
+        "lot_size": 20,
+        "compared_to": "2026-12-03 14:32:13",
+        "totals": "Since 14:30  CE BUY 0 / WRITE 40,573   PE BUY 0 / WRITE 197,301  (lots)",
+        "baseline": false,
+        "strikes": [
+          {
+            "label": "ITM6",
+            "strike": "82,900",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-3,289",
+              "prem": "481.50",
+              "dprem": "-45.80"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-65,808",
+              "prem": "3.95",
+              "dprem": "-5.75"
+            }
+          },
+          {
+            "label": "ITM5",
+            "strike": "83,000",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-10,498",
+              "prem": "383.80",
+              "dprem": "-44.60"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-142,605",
+              "prem": "5.70",
+              "dprem": "-9.90"
+            }
+          },
+          {
+            "label": "ITM4",
+            "strike": "83,100",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-6,512",
+              "prem": "283.10",
+              "dprem": "-58.20"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-36,500",
+              "prem": "7.60",
+              "dprem": "-17.05"
+            }
+          },
+          {
+            "label": "ITM3",
+            "strike": "83,200",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-10,511",
+              "prem": "191.90",
+              "dprem": "-64.30"
+            },
+            "put": {
+              "label": "WRITE",
+              "lots": "+73,201",
+              "prem": "13.65",
+              "dprem": "-26.25"
+            }
+          },
+          {
+            "label": "ITM2",
+            "strike": "83,300",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-23,551",
+              "prem": "108.20",
+              "dprem": "-73.40"
+            },
+            "put": {
+              "label": "WRITE",
+              "lots": "+83,744",
+              "prem": "31.65",
+              "dprem": "-34.05"
+            }
+          },
+          {
+            "label": "ITM1",
+            "strike": "83,400",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-29,775",
+              "prem": "48.20",
+              "dprem": "-73.65"
+            },
+            "put": {
+              "label": "WRITE",
+              "lots": "+40,356",
+              "prem": "71.05",
+              "dprem": "-33.65"
+            }
+          },
+          {
+            "label": "ATM",
+            "strike": "83,500",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-7,243",
+              "prem": "17.65",
+              "dprem": "-61.80"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-473",
+              "prem": "141.30",
+              "dprem": "-19.40"
+            }
+          },
+          {
+            "label": "OTM1",
+            "strike": "83,600",
+            "call": {
+              "label": "WRITE",
+              "lots": "+40,573",
+              "prem": "6.60",
+              "dprem": "-42.30"
+            },
+            "put": {
+              "label": "LONG EXIT",
+              "lots": "-1,141",
+              "prem": "228.55",
+              "dprem": "-3.50"
+            }
+          },
+          {
+            "label": "OTM2",
+            "strike": "83,700",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-91,192",
+              "prem": "3.20",
+              "dprem": "-26.35"
+            },
+            "put": {
+              "label": "SHORT COVER",
+              "lots": "-6,372",
+              "prem": "325.45",
+              "dprem": "+12.70"
+            }
+          },
+          {
+            "label": "OTM3",
+            "strike": "83,800",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-92,535",
+              "prem": "2.35",
+              "dprem": "-15.45"
+            },
+            "put": {
+              "label": "SHORT COVER",
+              "lots": "-4,307",
+              "prem": "424.95",
+              "dprem": "+23.10"
+            }
+          },
+          {
+            "label": "OTM4",
+            "strike": "83,900",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-56,382",
+              "prem": "1.85",
+              "dprem": "-9.65"
+            },
+            "put": {
+              "label": "SHORT COVER",
+              "lots": "-2,241",
+              "prem": "525.60",
+              "dprem": "+30.35"
+            }
+          },
+          {
+            "label": "OTM5",
+            "strike": "84,000",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-134,182",
+              "prem": "1.65",
+              "dprem": "-6.30"
+            },
+            "put": {
+              "label": "SHORT COVER",
+              "lots": "-5,641",
+              "prem": "622.25",
+              "dprem": "+30.85"
+            }
+          },
+          {
+            "label": "OTM6",
+            "strike": "84,100",
+            "call": {
+              "label": "LONG EXIT",
+              "lots": "-47,191",
+              "prem": "1.35",
+              "dprem": "-4.25"
+            },
+            "put": {
+              "label": "SHORT COVER",
+              "lots": "-1,423",
+              "prem": "721.35",
+              "dprem": "+29.80"
+            }
+          }
+        ]
+      }
+    },
     {
       "day": "2026-12-03",
       "clock": "15:00",
