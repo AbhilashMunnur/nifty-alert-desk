@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 15:26 IST",
+  "generated_at": "2026-12-03 15:31 IST",
   "nifty_oi": [
     {
       "day": "2026-12-03",
@@ -44665,6 +44665,18 @@
   "nifty_fut": [
     {
       "day": "2026-12-03",
+      "clock": "15:30",
+      "saved_at": "2026-12-03 15:31:14",
+      "contract": "NIFTY29DEC26FUT",
+      "expiry": "2026-12-29",
+      "label": "NEW SELLING",
+      "lots": "364 lots",
+      "since": "2026-12-03 15:16:10",
+      "price": "Price 25,784.70 \u2192 25,772.00  (-12.70)",
+      "oi": "Open interest 187,687 \u2192 188,051 lots"
+    },
+    {
+      "day": "2026-12-03",
       "clock": "15:15",
       "saved_at": "2026-12-03 15:16:10",
       "contract": "NIFTY29DEC26FUT",
@@ -46849,6 +46861,18 @@
     }
   ],
   "sensex_fut": [
+    {
+      "day": "2026-12-03",
+      "clock": "15:30",
+      "saved_at": "2026-12-03 15:31:15",
+      "contract": "SENSEX26DECFUT",
+      "expiry": "2026-12-31",
+      "label": "OI DOWN",
+      "lots": "12 lots",
+      "since": "2026-12-03 15:16:11",
+      "price": "Price 84,040.00 \u2192 84,040.00  (+0.00)",
+      "oi": "Open interest 1,844 \u2192 1,832 lots"
+    },
     {
       "day": "2026-12-03",
       "clock": "15:15",
@@ -49897,36 +49921,11 @@
     "saved": true,
     "started_on": "03-12-2026",
     "starting_capital": 10000000.0,
-    "capital": 10000000.0,
-    "realised": 0.0,
-    "updated_at": "2026-12-03 10:05:47",
-    "flat": false,
-    "open": {
-      "date": "03-12-2026",
-      "event": "Entry",
-      "time": "10:05",
-      "exit_date": "",
-      "script": "SENSEX",
-      "tier": "base",
-      "signal_side": "Buy",
-      "opt_side": "CE",
-      "symbol": "SENSEX26D1083600CE",
-      "strike": 83600,
-      "expiry": "2026-12-10",
-      "price": 795.98,
-      "slip": 6.6797,
-      "pcr": 0.7079,
-      "pcr_rank": 0.1017,
-      "points": null,
-      "lots": 628,
-      "gross": null,
-      "charges": null,
-      "net": null,
-      "exit_why": "",
-      "capital_before": 10000000.0,
-      "capital_after": null,
-      "exit_clock": "15:15"
-    },
+    "capital": 9771789.83,
+    "realised": -228210.17,
+    "updated_at": "2026-12-03 15:25:37",
+    "flat": true,
+    "open": null,
     "rows": [
       {
         "date": "03-12-2026",
@@ -49951,8 +49950,32 @@
         "net": null,
         "exit_why": "",
         "capital_before": 10000000.0,
-        "capital_after": null,
-        "exit_clock": "15:15"
+        "capital_after": null
+      },
+      {
+        "date": "03-12-2026",
+        "event": "Exit",
+        "time": "15:15",
+        "exit_date": "03-12-2026",
+        "script": "SENSEX",
+        "tier": "base",
+        "signal_side": "Buy",
+        "opt_side": "CE",
+        "symbol": "SENSEX26D1083600CE",
+        "strike": 83600,
+        "expiry": "2026-12-10",
+        "price": 779.67,
+        "slip": 6.6797,
+        "pcr": 0.7079,
+        "pcr_rank": 0.1017,
+        "points": -16.31,
+        "lots": 628,
+        "gross": -204853.6,
+        "charges": 23356.57,
+        "net": -228210.17,
+        "exit_why": "time",
+        "capital_before": 10000000.0,
+        "capital_after": 9771789.83
       }
     ],
     "same_day": true
@@ -49962,39 +49985,11 @@
     "saved": true,
     "started_on": "03-12-2026",
     "starting_capital": 10000000.0,
-    "capital": 10000000.0,
-    "realised": 0.0,
-    "updated_at": "2026-12-03 10:05:47",
-    "flat": false,
-    "open": {
-      "date": "03-12-2026",
-      "event": "Entry",
-      "time": "10:05",
-      "exit_date": "",
-      "script": "SENSEX",
-      "tier": "base",
-      "side": "Buy",
-      "strike": "CE 83600 / PE 83800",
-      "expiry": "2026-12-10",
-      "long_opt": "CE",
-      "short_opt": "PE",
-      "long_symbol": "SENSEX26D1083600CE",
-      "short_symbol": "SENSEX26D1083800PE",
-      "long_price": 792.5,
-      "short_price": 853.94,
-      "long_lots": 120,
-      "short_lots": 40,
-      "pcr": 0.7079,
-      "pcr_rank": 0.1017,
-      "long_points": null,
-      "short_points": null,
-      "net": null,
-      "charges": null,
-      "exit_why": "",
-      "capital_before": 10000000.0,
-      "capital_after": null,
-      "exit_clock": "15:25"
-    },
+    "capital": 10032591.2,
+    "realised": 32591.2,
+    "updated_at": "2026-12-03 15:25:38",
+    "flat": true,
+    "open": null,
     "rows": [
       {
         "date": "03-12-2026",
@@ -50022,54 +50017,81 @@
         "charges": null,
         "exit_why": "",
         "capital_before": 10000000.0,
-        "capital_after": null,
-        "exit_clock": "15:25"
+        "capital_after": null
+      },
+      {
+        "date": "03-12-2026",
+        "event": "Exit",
+        "time": "15:25",
+        "exit_date": "03-12-2026",
+        "script": "SENSEX",
+        "tier": "base",
+        "side": "Buy",
+        "strike": "CE 83600 / PE 83800",
+        "expiry": "2026-12-10",
+        "long_opt": "CE",
+        "short_opt": "PE",
+        "long_symbol": "SENSEX26D1083600CE",
+        "short_symbol": "SENSEX26D1083800PE",
+        "long_price": 783.15,
+        "short_price": 777.46,
+        "long_lots": 120,
+        "short_lots": 40,
+        "pcr": 0.7079,
+        "pcr_rank": 0.1017,
+        "long_points": -9.35,
+        "short_points": 76.48,
+        "net": 32591.2,
+        "charges": 6152.8,
+        "exit_why": "time",
+        "capital_before": 10000000.0,
+        "capital_after": 10032591.2
       }
     ],
     "same_day": true
   },
   "paper_decision": {
     "day": "2026-12-03",
-    "checked_at": "2026-12-03 14:19:41",
+    "checked_at": "2026-12-03 14:15:46",
     "scripts": [
       {
         "script": "BANKNIFTY",
-        "spot": 63139.9,
-        "pcr": 1.1818,
-        "rank": 0.6949,
+        "spot": 63198.3,
+        "pcr": 1.0583,
+        "rank": 0.678,
         "tier": "",
         "side": "",
         "expiry": "2026-12-29",
-        "reason": "BankNifty 69.5% is outside base 20/80 and filler 25/75."
+        "reason": "BankNifty 67.8% is outside base 20/80 and filler 25/75."
       },
       {
         "script": "SENSEX",
-        "spot": 83349.51,
-        "pcr": 1.1999,
-        "rank": 0.5932,
+        "spot": 83416.09,
+        "pcr": 0.8698,
+        "rank": 0.4576,
         "tier": "",
         "side": "",
         "expiry": "2026-12-03",
-        "reason": "Sensex 59.3% is outside base 20/80 and filler 25/75."
+        "reason": "Sensex 45.8% is outside base 20/80 and filler 25/75."
       },
       {
         "script": "NIFTY",
-        "spot": 25588.8,
-        "pcr": 1.1066,
-        "rank": 0.7119,
+        "spot": 25608.1,
+        "pcr": 1.1037,
+        "rank": 0.6949,
         "tier": "",
         "side": "",
         "expiry": "2026-12-08",
-        "reason": "Nifty 71.2% is outside base 10/90 and filler 25/75."
+        "reason": "Nifty 69.5% is outside base 10/90 and filler 25/75."
       }
     ],
     "synthetic": {
       "taken": false,
-      "summary": "No position. BankNifty 69.5% is outside base 20/80 and filler 25/75. Sensex 59.3% is outside base 20/80 and filler 25/75. Nifty 71.2% is outside base 10/90 and filler 25/75."
+      "summary": "No position. BankNifty 67.8% is outside base 20/80 and filler 25/75. Sensex 45.8% is outside base 20/80 and filler 25/75. Nifty 69.5% is outside base 10/90 and filler 25/75."
     },
     "option_buy": {
       "taken": false,
-      "summary": "No position. BankNifty 69.5% is outside base 20/80 and filler 25/75. Sensex 59.3% is outside base 20/80 and filler 25/75. Nifty 71.2% is outside base 10/90 and filler 25/75."
+      "summary": "No position. BankNifty 67.8% is outside base 20/80 and filler 25/75. Sensex 45.8% is outside base 20/80 and filler 25/75. Nifty 69.5% is outside base 10/90 and filler 25/75."
     }
   },
   "intraday_decision": {
@@ -50116,5 +50138,32 @@
       "summary": "No position. BankNifty 64.4% is outside base 20/80 and filler 25/75. Sensex 45.8% is outside base 20/80 and filler 25/75. Nifty 71.2% is outside base 10/90 and filler 25/75."
     }
   },
-  "fut_days": []
+  "fut_days": [
+    {
+      "name": "NIFTY",
+      "day": "2026-12-03",
+      "label": "SHORT BUILDUP",
+      "lines": [
+        "NIFTY FUT DAY \u2014 03 Dec 2026 15:31",
+        "NIFTY29DEC26FUT  expiry 2026-12-29",
+        "2026-12-03 09:31:15 \u2192 2026-12-03 15:31:14  SHORT BUILDUP",
+        "Lots 183,750 \u2192 188,051  (+4,301, +2.34%)",
+        "Price 25,909.40 \u2192 25,772.00  (-137.40)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    },
+    {
+      "name": "SENSEX",
+      "day": "2026-12-03",
+      "label": "SHORT BUILDUP",
+      "lines": [
+        "SENSEX FUT DAY \u2014 03 Dec 2026 15:31",
+        "SENSEX26DECFUT  expiry 2026-12-31",
+        "2026-12-03 09:31:16 \u2192 2026-12-03 15:31:15  SHORT BUILDUP",
+        "Lots 1,786 \u2192 1,832  (+46, +2.58%)",
+        "Price 84,573.90 \u2192 84,040.00  (-533.90)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    }
+  ]
 }
