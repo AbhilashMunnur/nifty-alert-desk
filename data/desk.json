@@ -3,6 +3,99 @@
   "nifty_oi": [
     {
       "day": "2026-12-03",
+      "clock": "10:00",
+      "saved_at": "2026-12-03 10:01:04",
+      "expiry": "2026-12-08",
+      "atm": "25,650",
+      "lot_size": 65,
+      "compared_to": "2026-12-03 09:51:39",
+      "totals": "This interval  CE BUY 0 / WRITE 29,397   PE BUY 12,376 / WRITE 0  (lots)",
+      "baseline": false,
+      "strikes": [
+        {
+          "label": "ITM2",
+          "strike": "25,550",
+          "call": {
+            "label": "WRITE",
+            "lots": "+980",
+            "prem": "252.70",
+            "dprem": "-11.00"
+          },
+          "put": {
+            "label": "BUY",
+            "lots": "+1,829",
+            "prem": "128.00",
+            "dprem": "+5.70"
+          }
+        },
+        {
+          "label": "ITM1",
+          "strike": "25,600",
+          "call": {
+            "label": "WRITE",
+            "lots": "+8,152",
+            "prem": "223.90",
+            "dprem": "-10.10"
+          },
+          "put": {
+            "label": "BUY",
+            "lots": "+6,877",
+            "prem": "148.15",
+            "dprem": "+6.35"
+          }
+        },
+        {
+          "label": "ATM",
+          "strike": "25,650",
+          "call": {
+            "label": "WRITE",
+            "lots": "+9,505",
+            "prem": "196.25",
+            "dprem": "-8.90"
+          },
+          "put": {
+            "label": "BUY",
+            "lots": "+3,670",
+            "prem": "170.00",
+            "dprem": "+5.95"
+          }
+        },
+        {
+          "label": "OTM1",
+          "strike": "25,700",
+          "call": {
+            "label": "WRITE",
+            "lots": "+10,657",
+            "prem": "170.25",
+            "dprem": "-8.75"
+          },
+          "put": {
+            "label": "SHORT COVER",
+            "lots": "-7,958",
+            "prem": "195.45",
+            "dprem": "+7.70"
+          }
+        },
+        {
+          "label": "OTM2",
+          "strike": "25,750",
+          "call": {
+            "label": "WRITE",
+            "lots": "+103",
+            "prem": "148.10",
+            "dprem": "-7.35"
+          },
+          "put": {
+            "label": "SHORT COVER",
+            "lots": "-5,713",
+            "prem": "221.00",
+            "dprem": "+7.75"
+          }
+        }
+      ]
+    },
+    {
+      "day": "2026-12-03",
       "clock": "09:45",
       "saved_at": "2026-12-03 09:51:39",
       "expiry": "2026-12-08",
@@ -19489,6 +19582,99 @@
     }
   ],
   "sensex_oi": [
+    {
+      "day": "2026-12-03",
+      "clock": "10:00",
+      "saved_at": "2026-12-03 10:01:41",
+      "expiry": "2026-12-03",
+      "atm": "83,500",
+      "lot_size": 20,
+      "compared_to": "2026-12-03 09:57:32",
+      "totals": "This interval  CE BUY 0 / WRITE 21,529   PE BUY 19,126 / WRITE 0  (lots)",
+      "baseline": false,
+      "strikes": [
+        {
+          "label": "ITM2",
+          "strike": "83,300",
+          "call": {
+            "label": "n/a",
+            "lots": null,
+            "prem": "362.90",
+            "dprem": null
+          },
+          "put": {
+            "label": "n/a",
+            "lots": null,
+            "prem": "152.65",
+            "dprem": null
+          }
+        },
+        {
+          "label": "ITM1",
+          "strike": "83,400",
+          "call": {
+            "label": "LONG EXIT",
+            "lots": "-813",
+            "prem": "300.00",
+            "dprem": "-43.75"
+          },
+          "put": {
+            "label": "BUY",
+            "lots": "+1,289",
+            "prem": "192.05",
+            "dprem": "+24.05"
+          }
+        },
+        {
+          "label": "ATM",
+          "strike": "83,500",
+          "call": {
+            "label": "WRITE",
+            "lots": "+2,025",
+            "prem": "245.70",
+            "dprem": "-38.30"
+          },
+          "put": {
+            "label": "BUY",
+            "lots": "+7,321",
+            "prem": "237.20",
+            "dprem": "+27.20"
+          }
+        },
+        {
+          "label": "OTM1",
+          "strike": "83,600",
+          "call": {
+            "label": "WRITE",
+            "lots": "+10,847",
+            "prem": "198.10",
+            "dprem": "-33.45"
+          },
+          "put": {
+            "label": "BUY",
+            "lots": "+8,237",
+            "prem": "288.95",
+            "dprem": "+27.15"
+          }
+        },
+        {
+          "label": "OTM2",
+          "strike": "83,700",
+          "call": {
+            "label": "WRITE",
+            "lots": "+8,657",
+            "prem": "158.20",
+            "dprem": "-27.15"
+          },
+          "put": {
+            "label": "BUY",
+            "lots": "+2,279",
+            "prem": "349.20",
+            "dprem": "+31.60"
+          }
+        }
+      ]
+    },
     {
       "day": "2026-12-03",
       "clock": "09:45",
@@ -43636,47 +43822,47 @@
     "same_day": true
   },
   "paper_decision": {
-    "day": "2026-12-02",
-    "checked_at": "2026-12-02 14:15:49",
+    "day": "2026-12-01",
+    "checked_at": "2026-12-01 14:15:44",
     "scripts": [
       {
         "script": "BANKNIFTY",
-        "spot": 63512.95,
-        "pcr": 0.9927,
-        "rank": 0.6441,
-        "tier": "",
-        "side": "",
-        "expiry": "2026-12-29",
-        "reason": "BankNifty 64.4% is outside base 20/80 and filler 25/75."
-      },
-      {
-        "script": "SENSEX",
-        "spot": 83472.7,
-        "pcr": 0.8903,
+        "spot": 64289.0,
+        "pcr": 0.843,
         "rank": 0.4746,
         "tier": "",
         "side": "",
+        "expiry": "2026-12-29",
+        "reason": "BankNifty 47.5% is outside base 20/80 and filler 30/70."
+      },
+      {
+        "script": "SENSEX",
+        "spot": 84454.58,
+        "pcr": 0.7435,
+        "rank": 0.322,
+        "tier": "",
+        "side": "",
         "expiry": "2026-12-03",
-        "reason": "Sensex 47.5% is outside base 20/80 and filler 25/75."
+        "reason": "Sensex 32.2% is outside base 20/80 and filler 30/70."
       },
       {
         "script": "NIFTY",
-        "spot": 25611.4,
-        "pcr": 1.1334,
-        "rank": 0.7288,
+        "spot": 25911.7,
+        "pcr": 0.7871,
+        "rank": 0.4576,
         "tier": "",
         "side": "",
-        "expiry": "2026-12-08",
-        "reason": "Nifty 72.9% is outside base 10/90 and filler 25/75."
+        "expiry": "2026-12-01",
+        "reason": "Nifty 45.8% is outside base 10/90 and filler 30/70."
       }
     ],
     "synthetic": {
       "taken": false,
-      "summary": "No position. BankNifty 64.4% is outside base 20/80 and filler 25/75. Sensex 47.5% is outside base 20/80 and filler 25/75. Nifty 72.9% is outside base 10/90 and filler 25/75."
+      "summary": "No position. BankNifty 47.5% is outside base 20/80 and filler 30/70. Sensex 32.2% is outside base 20/80 and filler 30/70. Nifty 45.8% is outside base 10/90 and filler 30/70."
     },
     "option_buy": {
       "taken": false,
-      "summary": "No position. BankNifty 64.4% is outside base 20/80 and filler 25/75. Sensex 47.5% is outside base 20/80 and filler 25/75. Nifty 72.9% is outside base 10/90 and filler 25/75."
+      "summary": "No position. BankNifty 47.5% is outside base 20/80 and filler 30/70. Sensex 32.2% is outside base 20/80 and filler 30/70. Nifty 45.8% is outside base 10/90 and filler 30/70."
     }
   },
   "intraday_decision": null,
