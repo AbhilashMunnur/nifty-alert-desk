@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 10:06 IST",
+  "generated_at": "2026-12-03 10:07 IST",
   "nifty_oi": [
     {
       "day": "2026-12-03",
@@ -43977,46 +43977,46 @@
   },
   "intraday_decision": {
     "day": "2026-12-03",
-    "checked_at": "2026-12-03 10:05:47",
+    "checked_at": "2026-12-03 10:06:25",
     "scripts": [
       {
         "script": "BANKNIFTY",
-        "spot": 63525.15,
-        "pcr": 0.9865,
-        "rank": 0.661,
+        "spot": 63507.05,
+        "pcr": 0.9788,
+        "rank": 0.6441,
         "tier": "",
         "side": "",
         "expiry": "2026-12-29",
-        "reason": "BankNifty 66.1% is outside base 20/80 and filler 25/75."
+        "reason": "BankNifty 64.4% is outside base 20/80 and filler 25/75."
       },
       {
         "script": "SENSEX",
-        "spot": 83594.84,
-        "pcr": 0.7079,
-        "rank": 0.1017,
-        "tier": "base",
-        "side": "Buy",
+        "spot": 83449.87,
+        "pcr": 1.1063,
+        "rank": 0.4576,
+        "tier": "",
+        "side": "",
         "expiry": "2026-12-03",
-        "reason": "Sensex 10.2% is a base Buy."
+        "reason": "Sensex 45.8% is outside base 20/80 and filler 25/75."
       },
       {
         "script": "NIFTY",
-        "spot": 25650.3,
-        "pcr": 1.0148,
-        "rank": 0.5763,
+        "spot": 25609.05,
+        "pcr": 1.1632,
+        "rank": 0.7119,
         "tier": "",
         "side": "",
         "expiry": "2026-12-08",
-        "reason": "Nifty 57.6% is outside base 10/90 and filler 25/75."
+        "reason": "Nifty 71.2% is outside base 10/90 and filler 25/75."
       }
     ],
     "buy": {
-      "taken": true,
-      "summary": "Position taken. Entry 10:05. Base Buy SENSEX at rank 10.2%."
+      "taken": false,
+      "summary": "No position. BankNifty 64.4% is outside base 20/80 and filler 25/75. Sensex 45.8% is outside base 20/80 and filler 25/75. Nifty 71.2% is outside base 10/90 and filler 25/75."
     },
     "ratio": {
-      "taken": true,
-      "summary": "Position taken. Entry 10:05. Base Buy SENSEX at rank 10.2%."
+      "taken": false,
+      "summary": "No position. BankNifty 64.4% is outside base 20/80 and filler 25/75. Sensex 45.8% is outside base 20/80 and filler 25/75. Nifty 71.2% is outside base 10/90 and filler 25/75."
     }
   },
   "fut_days": []
