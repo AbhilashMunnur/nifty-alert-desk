@@ -1,95 +1,95 @@
 {
-  "generated_at": "2026-12-03 10:05 IST",
+  "generated_at": "2026-12-03 10:06 IST",
   "nifty_oi": [
     {
       "day": "2026-12-03",
       "clock": "10:00",
-      "saved_at": "2026-12-03 10:01:04",
+      "saved_at": "2026-12-03 10:05:34",
       "expiry": "2026-12-08",
-      "atm": "25,650",
+      "atm": "25,600",
       "lot_size": 65,
       "compared_to": "2026-12-03 09:51:39",
-      "totals": "This interval  CE BUY 0 / WRITE 29,397   PE BUY 12,376 / WRITE 0  (lots)",
+      "totals": "This interval  CE BUY 0 / WRITE 35,057   PE BUY 16,526 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
           "label": "ITM2",
-          "strike": "25,550",
+          "strike": "25,500",
           "call": {
-            "label": "WRITE",
-            "lots": "+980",
-            "prem": "252.70",
-            "dprem": "-11.00"
+            "label": "n/a",
+            "lots": null,
+            "prem": "275.75",
+            "dprem": null
           },
           "put": {
-            "label": "BUY",
-            "lots": "+1,829",
-            "prem": "128.00",
-            "dprem": "+5.70"
+            "label": "n/a",
+            "lots": null,
+            "prem": "113.95",
+            "dprem": null
           }
         },
         {
           "label": "ITM1",
-          "strike": "25,600",
+          "strike": "25,550",
           "call": {
             "label": "WRITE",
-            "lots": "+8,152",
-            "prem": "223.90",
-            "dprem": "-10.10"
+            "lots": "+1,468",
+            "prem": "243.65",
+            "dprem": "-20.05"
           },
           "put": {
             "label": "BUY",
-            "lots": "+6,877",
-            "prem": "148.15",
-            "dprem": "+6.35"
+            "lots": "+2,969",
+            "prem": "133.10",
+            "dprem": "+10.80"
           }
         },
         {
           "label": "ATM",
-          "strike": "25,650",
+          "strike": "25,600",
           "call": {
             "label": "WRITE",
-            "lots": "+9,505",
-            "prem": "196.25",
-            "dprem": "-8.90"
+            "lots": "+10,700",
+            "prem": "215.00",
+            "dprem": "-19.00"
           },
           "put": {
             "label": "BUY",
-            "lots": "+3,670",
-            "prem": "170.00",
-            "dprem": "+5.95"
+            "lots": "+7,742",
+            "prem": "154.50",
+            "dprem": "+12.70"
           }
         },
         {
           "label": "OTM1",
-          "strike": "25,700",
+          "strike": "25,650",
           "call": {
             "label": "WRITE",
-            "lots": "+10,657",
-            "prem": "170.25",
-            "dprem": "-8.75"
+            "lots": "+11,594",
+            "prem": "188.05",
+            "dprem": "-17.10"
           },
           "put": {
-            "label": "SHORT COVER",
-            "lots": "-7,958",
-            "prem": "195.45",
-            "dprem": "+7.70"
+            "label": "BUY",
+            "lots": "+5,815",
+            "prem": "177.55",
+            "dprem": "+13.50"
           }
         },
         {
           "label": "OTM2",
-          "strike": "25,750",
+          "strike": "25,700",
           "call": {
             "label": "WRITE",
-            "lots": "+103",
-            "prem": "148.10",
-            "dprem": "-7.35"
+            "lots": "+11,295",
+            "prem": "163.30",
+            "dprem": "-15.70"
           },
           "put": {
             "label": "SHORT COVER",
-            "lots": "-5,713",
-            "prem": "221.00",
-            "dprem": "+7.75"
+            "lots": "-10,265",
+            "prem": "202.75",
+            "dprem": "+15.00"
           }
         }
       ]
@@ -19585,12 +19585,12 @@
     {
       "day": "2026-12-03",
       "clock": "10:00",
-      "saved_at": "2026-12-03 10:01:41",
+      "saved_at": "2026-12-03 10:06:10",
       "expiry": "2026-12-03",
       "atm": "83,500",
       "lot_size": 20,
       "compared_to": "2026-12-03 09:57:32",
-      "totals": "This interval  CE BUY 0 / WRITE 21,529   PE BUY 19,126 / WRITE 0  (lots)",
+      "totals": "This interval  CE BUY 0 / WRITE 66,815   PE BUY 38,093 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -19599,13 +19599,13 @@
           "call": {
             "label": "n/a",
             "lots": null,
-            "prem": "362.90",
+            "prem": "320.00",
             "dprem": null
           },
           "put": {
             "label": "n/a",
             "lots": null,
-            "prem": "152.65",
+            "prem": "174.60",
             "dprem": null
           }
         },
@@ -19613,16 +19613,16 @@
           "label": "ITM1",
           "strike": "83,400",
           "call": {
-            "label": "LONG EXIT",
-            "lots": "-813",
-            "prem": "300.00",
-            "dprem": "-43.75"
+            "label": "WRITE",
+            "lots": "+10,069",
+            "prem": "264.70",
+            "dprem": "-79.05"
           },
           "put": {
             "label": "BUY",
-            "lots": "+1,289",
-            "prem": "192.05",
-            "dprem": "+24.05"
+            "lots": "+24,545",
+            "prem": "218.70",
+            "dprem": "+50.70"
           }
         },
         {
@@ -19630,15 +19630,15 @@
           "strike": "83,500",
           "call": {
             "label": "WRITE",
-            "lots": "+2,025",
-            "prem": "245.70",
-            "dprem": "-38.30"
+            "lots": "+28,370",
+            "prem": "212.00",
+            "dprem": "-72.00"
           },
           "put": {
             "label": "BUY",
-            "lots": "+7,321",
-            "prem": "237.20",
-            "dprem": "+27.20"
+            "lots": "+4,778",
+            "prem": "269.05",
+            "dprem": "+59.05"
           }
         },
         {
@@ -19646,15 +19646,15 @@
           "strike": "83,600",
           "call": {
             "label": "WRITE",
-            "lots": "+10,847",
-            "prem": "198.10",
-            "dprem": "-33.45"
+            "lots": "+22,439",
+            "prem": "172.45",
+            "dprem": "-59.10"
           },
           "put": {
             "label": "BUY",
-            "lots": "+8,237",
-            "prem": "288.95",
-            "dprem": "+27.15"
+            "lots": "+8,770",
+            "prem": "324.25",
+            "dprem": "+62.45"
           }
         },
         {
@@ -19662,15 +19662,15 @@
           "strike": "83,700",
           "call": {
             "label": "WRITE",
-            "lots": "+8,657",
-            "prem": "158.20",
-            "dprem": "-27.15"
+            "lots": "+5,937",
+            "prem": "137.25",
+            "dprem": "-48.10"
           },
           "put": {
-            "label": "BUY",
-            "lots": "+2,279",
-            "prem": "349.20",
-            "dprem": "+31.60"
+            "label": "SHORT COVER",
+            "lots": "-7,361",
+            "prem": "387.80",
+            "dprem": "+70.20"
           }
         }
       ]
@@ -43802,62 +43802,10 @@
     "starting_capital": 10000000.0,
     "capital": 10000000.0,
     "realised": 0.0,
-    "updated_at": "2026-12-03 10:05:47",
-    "flat": false,
-    "open": {
-      "date": "03-12-2026",
-      "event": "Entry",
-      "time": "10:05",
-      "exit_date": "",
-      "script": "SENSEX",
-      "tier": "base",
-      "signal_side": "Buy",
-      "opt_side": "CE",
-      "symbol": "SENSEX26D1083600CE",
-      "strike": 83600,
-      "expiry": "2026-12-10",
-      "price": 795.98,
-      "slip": 6.6797,
-      "pcr": 0.7079,
-      "pcr_rank": 0.1017,
-      "points": null,
-      "lots": 628,
-      "gross": null,
-      "charges": null,
-      "net": null,
-      "exit_why": "",
-      "capital_before": 10000000.0,
-      "capital_after": null,
-      "exit_clock": "15:15"
-    },
-    "rows": [
-      {
-        "date": "03-12-2026",
-        "event": "Entry",
-        "time": "10:05",
-        "exit_date": "",
-        "script": "SENSEX",
-        "tier": "base",
-        "signal_side": "Buy",
-        "opt_side": "CE",
-        "symbol": "SENSEX26D1083600CE",
-        "strike": 83600,
-        "expiry": "2026-12-10",
-        "price": 795.98,
-        "slip": 6.6797,
-        "pcr": 0.7079,
-        "pcr_rank": 0.1017,
-        "points": null,
-        "lots": 628,
-        "gross": null,
-        "charges": null,
-        "net": null,
-        "exit_why": "",
-        "capital_before": 10000000.0,
-        "capital_after": null,
-        "exit_clock": "15:15"
-      }
-    ],
+    "updated_at": "2026-12-02 00:50:00",
+    "flat": true,
+    "open": null,
+    "rows": [],
     "same_day": true
   },
   "intraday_ratio": {
@@ -43867,157 +43815,56 @@
     "starting_capital": 10000000.0,
     "capital": 10000000.0,
     "realised": 0.0,
-    "updated_at": "2026-12-03 10:05:47",
-    "flat": false,
-    "open": {
-      "date": "03-12-2026",
-      "event": "Entry",
-      "time": "10:05",
-      "exit_date": "",
-      "script": "SENSEX",
-      "tier": "base",
-      "side": "Buy",
-      "strike": "CE 83600 / PE 83800",
-      "expiry": "2026-12-10",
-      "long_opt": "CE",
-      "short_opt": "PE",
-      "long_symbol": "SENSEX26D1083600CE",
-      "short_symbol": "SENSEX26D1083800PE",
-      "long_price": 792.5,
-      "short_price": 853.94,
-      "long_lots": 120,
-      "short_lots": 40,
-      "pcr": 0.7079,
-      "pcr_rank": 0.1017,
-      "long_points": null,
-      "short_points": null,
-      "net": null,
-      "charges": null,
-      "exit_why": "",
-      "capital_before": 10000000.0,
-      "capital_after": null,
-      "exit_clock": "15:25"
-    },
-    "rows": [
-      {
-        "date": "03-12-2026",
-        "event": "Entry",
-        "time": "10:05",
-        "exit_date": "",
-        "script": "SENSEX",
-        "tier": "base",
-        "side": "Buy",
-        "strike": "CE 83600 / PE 83800",
-        "expiry": "2026-12-10",
-        "long_opt": "CE",
-        "short_opt": "PE",
-        "long_symbol": "SENSEX26D1083600CE",
-        "short_symbol": "SENSEX26D1083800PE",
-        "long_price": 792.5,
-        "short_price": 853.94,
-        "long_lots": 120,
-        "short_lots": 40,
-        "pcr": 0.7079,
-        "pcr_rank": 0.1017,
-        "long_points": null,
-        "short_points": null,
-        "net": null,
-        "charges": null,
-        "exit_why": "",
-        "capital_before": 10000000.0,
-        "capital_after": null,
-        "exit_clock": "15:25"
-      }
-    ],
+    "updated_at": "2026-12-02 00:50:00",
+    "flat": true,
+    "open": null,
+    "rows": [],
     "same_day": true
   },
   "paper_decision": {
-    "day": "2026-12-02",
-    "checked_at": "2026-12-02 14:15:49",
+    "day": "2026-12-01",
+    "checked_at": "2026-12-01 14:15:44",
     "scripts": [
       {
         "script": "BANKNIFTY",
-        "spot": 63512.95,
-        "pcr": 0.9927,
-        "rank": 0.6441,
-        "tier": "",
-        "side": "",
-        "expiry": "2026-12-29",
-        "reason": "BankNifty 64.4% is outside base 20/80 and filler 25/75."
-      },
-      {
-        "script": "SENSEX",
-        "spot": 83472.7,
-        "pcr": 0.8903,
+        "spot": 64289.0,
+        "pcr": 0.843,
         "rank": 0.4746,
         "tier": "",
         "side": "",
+        "expiry": "2026-12-29",
+        "reason": "BankNifty 47.5% is outside base 20/80 and filler 30/70."
+      },
+      {
+        "script": "SENSEX",
+        "spot": 84454.58,
+        "pcr": 0.7435,
+        "rank": 0.322,
+        "tier": "",
+        "side": "",
         "expiry": "2026-12-03",
-        "reason": "Sensex 47.5% is outside base 20/80 and filler 25/75."
+        "reason": "Sensex 32.2% is outside base 20/80 and filler 30/70."
       },
       {
         "script": "NIFTY",
-        "spot": 25611.4,
-        "pcr": 1.1334,
-        "rank": 0.7288,
+        "spot": 25911.7,
+        "pcr": 0.7871,
+        "rank": 0.4576,
         "tier": "",
         "side": "",
-        "expiry": "2026-12-08",
-        "reason": "Nifty 72.9% is outside base 10/90 and filler 25/75."
+        "expiry": "2026-12-01",
+        "reason": "Nifty 45.8% is outside base 10/90 and filler 30/70."
       }
     ],
     "synthetic": {
       "taken": false,
-      "summary": "No position. BankNifty 64.4% is outside base 20/80 and filler 25/75. Sensex 47.5% is outside base 20/80 and filler 25/75. Nifty 72.9% is outside base 10/90 and filler 25/75."
+      "summary": "No position. BankNifty 47.5% is outside base 20/80 and filler 30/70. Sensex 32.2% is outside base 20/80 and filler 30/70. Nifty 45.8% is outside base 10/90 and filler 30/70."
     },
     "option_buy": {
       "taken": false,
-      "summary": "No position. BankNifty 64.4% is outside base 20/80 and filler 25/75. Sensex 47.5% is outside base 20/80 and filler 25/75. Nifty 72.9% is outside base 10/90 and filler 25/75."
+      "summary": "No position. BankNifty 47.5% is outside base 20/80 and filler 30/70. Sensex 32.2% is outside base 20/80 and filler 30/70. Nifty 45.8% is outside base 10/90 and filler 30/70."
     }
   },
-  "intraday_decision": {
-    "day": "2026-12-03",
-    "checked_at": "2026-12-03 10:05:47",
-    "scripts": [
-      {
-        "script": "BANKNIFTY",
-        "spot": 63525.15,
-        "pcr": 0.9865,
-        "rank": 0.661,
-        "tier": "",
-        "side": "",
-        "expiry": "2026-12-29",
-        "reason": "BankNifty 66.1% is outside base 20/80 and filler 25/75."
-      },
-      {
-        "script": "SENSEX",
-        "spot": 83594.84,
-        "pcr": 0.7079,
-        "rank": 0.1017,
-        "tier": "base",
-        "side": "Buy",
-        "expiry": "2026-12-03",
-        "reason": "Sensex 10.2% is a base Buy."
-      },
-      {
-        "script": "NIFTY",
-        "spot": 25650.3,
-        "pcr": 1.0148,
-        "rank": 0.5763,
-        "tier": "",
-        "side": "",
-        "expiry": "2026-12-08",
-        "reason": "Nifty 57.6% is outside base 10/90 and filler 25/75."
-      }
-    ],
-    "buy": {
-      "taken": true,
-      "summary": "Position taken. Entry 10:05. Base Buy SENSEX at rank 10.2%."
-    },
-    "ratio": {
-      "taken": true,
-      "summary": "Position taken. Entry 10:05. Base Buy SENSEX at rank 10.2%."
-    }
-  },
+  "intraday_decision": null,
   "fut_days": []
 }
