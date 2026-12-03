@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 14:25 IST",
+  "generated_at": "2026-12-03 14:31 IST",
   "nifty_oi": [
     {
       "day": "2026-12-03",
@@ -42234,6 +42234,18 @@
   "nifty_fut": [
     {
       "day": "2026-12-03",
+      "clock": "14:30",
+      "saved_at": "2026-12-03 14:31:17",
+      "contract": "NIFTY29DEC26FUT",
+      "expiry": "2026-12-29",
+      "label": "NEW BUYING",
+      "lots": "186 lots",
+      "since": "2026-12-03 14:16:03",
+      "price": "Price 25,774.90 \u2192 25,785.00  (+10.10)",
+      "oi": "Open interest 187,257 \u2192 187,443 lots"
+    },
+    {
+      "day": "2026-12-03",
       "clock": "14:15",
       "saved_at": "2026-12-03 14:16:03",
       "contract": "NIFTY29DEC26FUT",
@@ -44370,6 +44382,18 @@
     }
   ],
   "sensex_fut": [
+    {
+      "day": "2026-12-03",
+      "clock": "14:30",
+      "saved_at": "2026-12-03 14:31:18",
+      "contract": "SENSEX26DECFUT",
+      "expiry": "2026-12-31",
+      "label": "SHORT COVERING",
+      "lots": "1 lots",
+      "since": "2026-12-03 14:16:04",
+      "price": "Price 84,050.00 \u2192 84,118.85  (+68.85)",
+      "oi": "Open interest 1,851 \u2192 1,850 lots"
+    },
     {
       "day": "2026-12-03",
       "clock": "14:15",
@@ -47503,46 +47527,46 @@
   },
   "paper_decision": {
     "day": "2026-12-03",
-    "checked_at": "2026-12-03 14:19:41",
+    "checked_at": "2026-12-03 14:15:46",
     "scripts": [
       {
         "script": "BANKNIFTY",
-        "spot": 63139.9,
-        "pcr": 1.1818,
-        "rank": 0.6949,
+        "spot": 63198.3,
+        "pcr": 1.0583,
+        "rank": 0.678,
         "tier": "",
         "side": "",
         "expiry": "2026-12-29",
-        "reason": "BankNifty 69.5% is outside base 20/80 and filler 25/75."
+        "reason": "BankNifty 67.8% is outside base 20/80 and filler 25/75."
       },
       {
         "script": "SENSEX",
-        "spot": 83349.51,
-        "pcr": 1.1999,
-        "rank": 0.5932,
+        "spot": 83416.09,
+        "pcr": 0.8698,
+        "rank": 0.4576,
         "tier": "",
         "side": "",
         "expiry": "2026-12-03",
-        "reason": "Sensex 59.3% is outside base 20/80 and filler 25/75."
+        "reason": "Sensex 45.8% is outside base 20/80 and filler 25/75."
       },
       {
         "script": "NIFTY",
-        "spot": 25588.8,
-        "pcr": 1.1066,
-        "rank": 0.7119,
+        "spot": 25608.1,
+        "pcr": 1.1037,
+        "rank": 0.6949,
         "tier": "",
         "side": "",
         "expiry": "2026-12-08",
-        "reason": "Nifty 71.2% is outside base 10/90 and filler 25/75."
+        "reason": "Nifty 69.5% is outside base 10/90 and filler 25/75."
       }
     ],
     "synthetic": {
       "taken": false,
-      "summary": "No position. BankNifty 69.5% is outside base 20/80 and filler 25/75. Sensex 59.3% is outside base 20/80 and filler 25/75. Nifty 71.2% is outside base 10/90 and filler 25/75."
+      "summary": "No position. BankNifty 67.8% is outside base 20/80 and filler 25/75. Sensex 45.8% is outside base 20/80 and filler 25/75. Nifty 69.5% is outside base 10/90 and filler 25/75."
     },
     "option_buy": {
       "taken": false,
-      "summary": "No position. BankNifty 69.5% is outside base 20/80 and filler 25/75. Sensex 59.3% is outside base 20/80 and filler 25/75. Nifty 71.2% is outside base 10/90 and filler 25/75."
+      "summary": "No position. BankNifty 67.8% is outside base 20/80 and filler 25/75. Sensex 45.8% is outside base 20/80 and filler 25/75. Nifty 69.5% is outside base 10/90 and filler 25/75."
     }
   },
   "intraday_decision": {
