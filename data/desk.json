@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 10:17 IST",
+  "generated_at": "2026-12-03 10:31 IST",
   "nifty_oi": [
     {
       "day": "2026-12-03",
@@ -8,24 +8,24 @@
       "expiry": "2026-12-08",
       "atm": "25,600",
       "lot_size": 65,
-      "compared_to": "2026-12-03 10:05:19",
-      "totals": "This interval  CE BUY 0 / WRITE 32,543   PE BUY 11,277 / WRITE 0  (lots)",
+      "compared_to": "2026-12-03 10:05:34",
+      "totals": "This interval  CE BUY 0 / WRITE 34,922   PE BUY 11,277 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
           "label": "ITM2",
           "strike": "25,500",
           "call": {
-            "label": "n/a",
-            "lots": null,
+            "label": "WRITE",
+            "lots": "+2,379",
             "prem": "267.65",
-            "dprem": null
+            "dprem": "-8.10"
           },
           "put": {
-            "label": "n/a",
-            "lots": null,
+            "label": "SHORT COVER",
+            "lots": "-160",
             "prem": "119.65",
-            "dprem": null
+            "dprem": "+5.70"
           }
         },
         {
@@ -35,13 +35,13 @@
             "label": "WRITE",
             "lots": "+1,928",
             "prem": "237.00",
-            "dprem": "-6.35"
+            "dprem": "-6.65"
           },
           "put": {
             "label": "BUY",
             "lots": "+3,531",
             "prem": "140.30",
-            "dprem": "+5.45"
+            "dprem": "+7.20"
           }
         },
         {
@@ -51,13 +51,13 @@
             "label": "WRITE",
             "lots": "+17,538",
             "prem": "207.60",
-            "dprem": "-6.70"
+            "dprem": "-7.40"
           },
           "put": {
             "label": "BUY",
             "lots": "+7,746",
             "prem": "161.55",
-            "dprem": "+6.05"
+            "dprem": "+7.05"
           }
         },
         {
@@ -67,13 +67,13 @@
             "label": "WRITE",
             "lots": "+6,800",
             "prem": "182.30",
-            "dprem": "-5.45"
+            "dprem": "-5.75"
           },
           "put": {
             "label": "SHORT COVER",
             "lots": "-6,622",
             "prem": "185.80",
-            "dprem": "+7.20"
+            "dprem": "+8.25"
           }
         },
         {
@@ -83,13 +83,13 @@
             "label": "WRITE",
             "lots": "+6,277",
             "prem": "158.55",
-            "dprem": "-3.75"
+            "dprem": "-4.75"
           },
           "put": {
             "label": "SHORT COVER",
             "lots": "-6,294",
             "prem": "212.50",
-            "dprem": "+8.05"
+            "dprem": "+9.75"
           }
         }
       ]
@@ -194,88 +194,88 @@
       "expiry": "2026-12-08",
       "atm": "25,650",
       "lot_size": 65,
-      "compared_to": "2026-12-02 15:43:35",
-      "totals": "This interval  CE BUY 32,860 / WRITE 0   PE BUY 0 / WRITE 83,590  (lots)",
+      "compared_to": "2026-12-03 09:34:34",
+      "totals": "This interval  CE BUY 0 / WRITE 43,887   PE BUY 13,978 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
           "label": "ITM2",
           "strike": "25,550",
           "call": {
-            "label": "SHORT COVER",
-            "lots": "-2,698",
+            "label": "n/a",
+            "lots": null,
             "prem": "263.70",
-            "dprem": "+10.20"
+            "dprem": null
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+2,202",
+            "label": "n/a",
+            "lots": null,
             "prem": "122.30",
-            "dprem": "-21.80"
+            "dprem": null
           }
         },
         {
           "label": "ITM1",
           "strike": "25,600",
           "call": {
-            "label": "SHORT COVER",
-            "lots": "-14,524",
+            "label": "n/a",
+            "lots": null,
             "prem": "234.00",
-            "dprem": "+10.00"
+            "dprem": null
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+13,531",
+            "label": "n/a",
+            "lots": null,
             "prem": "141.80",
-            "dprem": "-24.20"
+            "dprem": null
           }
         },
         {
           "label": "ATM",
           "strike": "25,650",
           "call": {
-            "label": "SHORT COVER",
-            "lots": "-11,727",
+            "label": "WRITE",
+            "lots": "+5,359",
             "prem": "205.15",
-            "dprem": "+7.00"
+            "dprem": "-62.10"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+17,675",
+            "label": "BUY",
+            "lots": "+11,613",
             "prem": "164.05",
-            "dprem": "-25.30"
+            "dprem": "+59.10"
           }
         },
         {
           "label": "OTM1",
           "strike": "25,700",
           "call": {
-            "label": "BUY",
-            "lots": "+5,142",
+            "label": "WRITE",
+            "lots": "+24,664",
             "prem": "179.00",
-            "dprem": "+4.15"
+            "dprem": "-56.30"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+28,459",
+            "label": "BUY",
+            "lots": "+2,365",
             "prem": "187.75",
-            "dprem": "-27.90"
+            "dprem": "+64.15"
           }
         },
         {
           "label": "OTM2",
           "strike": "25,750",
           "call": {
-            "label": "BUY",
-            "lots": "+27,718",
+            "label": "WRITE",
+            "lots": "+13,864",
             "prem": "155.45",
-            "dprem": "+3.40"
+            "dprem": "-51.65"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+21,723",
+            "label": "SHORT COVER",
+            "lots": "-7,069",
             "prem": "213.25",
-            "dprem": "-30.40"
+            "dprem": "+69.40"
           }
         }
       ]
@@ -1124,88 +1124,88 @@
       "expiry": "2026-12-08",
       "atm": "25,600",
       "lot_size": 65,
-      "compared_to": "2026-12-02 13:46:18",
-      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 0  (lots)",
+      "compared_to": "2026-12-02 13:54:08",
+      "totals": "This interval  CE BUY 0 / WRITE 140   PE BUY 8,338 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
           "label": "ITM2",
           "strike": "25,500",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+467",
+            "label": "OI FALL",
+            "lots": "-97",
             "prem": "280.00",
-            "dprem": "-1.10"
+            "dprem": "-2.95"
           },
           "put": {
-            "label": "OI BUILD",
-            "lots": "+1,558",
+            "label": "BUY",
+            "lots": "+1,034",
             "prem": "137.30",
-            "dprem": "+0.50"
+            "dprem": "+3.75"
           }
         },
         {
           "label": "ITM1",
           "strike": "25,550",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+509",
+            "label": "OI FALL",
+            "lots": "-2",
             "prem": "249.65",
-            "dprem": "-1.80"
+            "dprem": "-3.15"
           },
           "put": {
-            "label": "OI BUILD",
-            "lots": "+1,687",
+            "label": "BUY",
+            "lots": "+1,416",
             "prem": "157.90",
-            "dprem": "+0.45"
+            "dprem": "+4.05"
           }
         },
         {
           "label": "ATM",
           "strike": "25,600",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+1,725",
+            "label": "OI FALL",
+            "lots": "-1,394",
             "prem": "222.45",
-            "dprem": "-1.70"
+            "dprem": "-2.30"
           },
           "put": {
-            "label": "OI BUILD",
-            "lots": "+3,247",
+            "label": "BUY",
+            "lots": "+2,450",
             "prem": "179.30",
-            "dprem": "-0.10"
+            "dprem": "+4.40"
           }
         },
         {
           "label": "OTM1",
           "strike": "25,650",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+1,830",
+            "label": "OI FALL",
+            "lots": "-916",
             "prem": "196.70",
-            "dprem": "-1.40"
+            "dprem": "-1.70"
           },
           "put": {
-            "label": "OI BUILD",
-            "lots": "+802",
+            "label": "BUY",
+            "lots": "+1,228",
             "prem": "203.15",
-            "dprem": "-0.25"
+            "dprem": "+4.45"
           }
         },
         {
           "label": "OTM2",
           "strike": "25,700",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+355",
+            "label": "WRITE",
+            "lots": "+140",
             "prem": "171.00",
-            "dprem": "-2.60"
+            "dprem": "-2.75"
           },
           "put": {
-            "label": "OI BUILD",
-            "lots": "+1,281",
+            "label": "BUY",
+            "lots": "+2,210",
             "prem": "229.90",
-            "dprem": "+0.30"
+            "dprem": "+4.85"
           }
         }
       ]
@@ -1217,8 +1217,8 @@
       "expiry": "2026-12-08",
       "atm": "25,600",
       "lot_size": 65,
-      "compared_to": "2026-12-02 13:24:57",
-      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 9,974 / WRITE 0  (lots)",
+      "compared_to": "2026-12-02 13:32:33",
+      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 1,298 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -1242,15 +1242,15 @@
           "strike": "25,550",
           "call": {
             "label": "LONG EXIT",
-            "lots": "-2,154",
+            "lots": "-1,480",
             "prem": "252.80",
-            "dprem": "-26.80"
+            "dprem": "-25.75"
           },
           "put": {
-            "label": "BUY",
-            "lots": "+898",
+            "label": "SHORT COVER",
+            "lots": "-2,182",
             "prem": "153.85",
-            "dprem": "+15.15"
+            "dprem": "+14.15"
           }
         },
         {
@@ -1258,15 +1258,15 @@
           "strike": "25,600",
           "call": {
             "label": "LONG EXIT",
-            "lots": "-5,276",
+            "lots": "-2,641",
             "prem": "224.75",
-            "dprem": "-24.90"
+            "dprem": "-24.60"
           },
           "put": {
             "label": "BUY",
-            "lots": "+4,829",
+            "lots": "+1,298",
             "prem": "174.90",
-            "dprem": "+15.95"
+            "dprem": "+15.40"
           }
         },
         {
@@ -1274,15 +1274,15 @@
           "strike": "25,650",
           "call": {
             "label": "LONG EXIT",
-            "lots": "-3,687",
+            "lots": "-2,274",
             "prem": "198.40",
-            "dprem": "-23.85"
+            "dprem": "-22.75"
           },
           "put": {
-            "label": "BUY",
-            "lots": "+684",
+            "label": "SHORT COVER",
+            "lots": "-4,060",
             "prem": "198.70",
-            "dprem": "+17.30"
+            "dprem": "+16.90"
           }
         },
         {
@@ -1290,15 +1290,15 @@
           "strike": "25,700",
           "call": {
             "label": "LONG EXIT",
-            "lots": "-1,123",
+            "lots": "-1,735",
             "prem": "173.75",
-            "dprem": "-22.55"
+            "dprem": "-21.70"
           },
           "put": {
-            "label": "BUY",
-            "lots": "+3,563",
+            "label": "SHORT COVER",
+            "lots": "-3,807",
             "prem": "225.05",
-            "dprem": "+19.05"
+            "dprem": "+19.55"
           }
         }
       ]
@@ -1310,8 +1310,8 @@
       "expiry": "2026-12-08",
       "atm": "25,650",
       "lot_size": 65,
-      "compared_to": "2026-12-02 13:16:10",
-      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 15,872  (lots)",
+      "compared_to": "2026-12-02 13:24:57",
+      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -1319,15 +1319,15 @@
           "strike": "25,550",
           "call": {
             "label": "OI FALL",
-            "lots": "-2,635",
+            "lots": "-674",
             "prem": "278.55",
-            "dprem": "+0.80"
+            "dprem": "-1.05"
           },
           "put": {
             "label": "OI BUILD",
-            "lots": "+3,738",
+            "lots": "+3,080",
             "prem": "139.70",
-            "dprem": "-2.00"
+            "dprem": "+1.00"
           }
         },
         {
@@ -1335,15 +1335,15 @@
           "strike": "25,600",
           "call": {
             "label": "OI FALL",
-            "lots": "-9,997",
+            "lots": "-2,635",
             "prem": "249.35",
-            "dprem": "+1.00"
+            "dprem": "-0.30"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+5,179",
+            "label": "OI BUILD",
+            "lots": "+3,531",
             "prem": "159.50",
-            "dprem": "-2.50"
+            "dprem": "+0.55"
           }
         },
         {
@@ -1351,31 +1351,31 @@
           "strike": "25,650",
           "call": {
             "label": "OI FALL",
-            "lots": "-5,389",
+            "lots": "-1,413",
             "prem": "221.15",
-            "dprem": "+0.40"
+            "dprem": "-1.10"
           },
           "put": {
             "label": "OI BUILD",
-            "lots": "+8,347",
+            "lots": "+4,744",
             "prem": "181.80",
-            "dprem": "-2.70"
+            "dprem": "+0.40"
           }
         },
         {
           "label": "OTM1",
           "strike": "25,700",
           "call": {
-            "label": "OI FALL",
-            "lots": "-34",
+            "label": "OI BUILD",
+            "lots": "+612",
             "prem": "195.45",
-            "dprem": "-0.10"
+            "dprem": "-0.85"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+9,747",
+            "label": "OI BUILD",
+            "lots": "+7,370",
             "prem": "205.50",
-            "dprem": "-4.05"
+            "dprem": "-0.50"
           }
         },
         {
@@ -1383,15 +1383,15 @@
           "strike": "25,750",
           "call": {
             "label": "OI FALL",
-            "lots": "-2,609",
+            "lots": "-1,016",
             "prem": "171.70",
-            "dprem": "-0.75"
+            "dprem": "-0.85"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+946",
+            "label": "OI BUILD",
+            "lots": "+456",
             "prem": "231.65",
-            "dprem": "-3.80"
+            "dprem": "-0.75"
           }
         }
       ]
@@ -1403,8 +1403,8 @@
       "expiry": "2026-12-08",
       "atm": "25,650",
       "lot_size": 65,
-      "compared_to": "2026-12-02 13:09:32",
-      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 10,650  (lots)",
+      "compared_to": "2026-12-02 13:11:05",
+      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 12,309  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -1412,15 +1412,15 @@
           "strike": "25,550",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-3,065",
+            "lots": "-2,769",
             "prem": "279.60",
-            "dprem": "+7.35"
+            "dprem": "+4.50"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+643",
+            "lots": "+1,056",
             "prem": "138.70",
-            "dprem": "-9.30"
+            "dprem": "-6.20"
           }
         },
         {
@@ -1428,15 +1428,15 @@
           "strike": "25,600",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-12,795",
+            "lots": "-11,054",
             "prem": "249.65",
-            "dprem": "+6.80"
+            "dprem": "+3.85"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-171",
+            "label": "WRITE",
+            "lots": "+217",
             "prem": "158.95",
-            "dprem": "-10.05"
+            "dprem": "-6.70"
           }
         },
         {
@@ -1444,15 +1444,15 @@
           "strike": "25,650",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-2,608",
+            "lots": "-1,269",
             "prem": "222.25",
-            "dprem": "+5.80"
+            "dprem": "+4.20"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+5,786",
+            "lots": "+6,330",
             "prem": "181.40",
-            "dprem": "-10.80"
+            "dprem": "-7.35"
           }
         },
         {
@@ -1460,15 +1460,15 @@
           "strike": "25,700",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-2,774",
+            "lots": "-1,722",
             "prem": "196.30",
-            "dprem": "+5.30"
+            "dprem": "+3.30"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+3,589",
+            "lots": "+4,059",
             "prem": "206.00",
-            "dprem": "-10.95"
+            "dprem": "-7.30"
           }
         },
         {
@@ -1476,15 +1476,15 @@
           "strike": "25,750",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-2,986",
+            "lots": "-2,459",
             "prem": "172.55",
-            "dprem": "+4.15"
+            "dprem": "+2.55"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+632",
+            "lots": "+647",
             "prem": "232.40",
-            "dprem": "-11.85"
+            "dprem": "-7.35"
           }
         }
       ]
@@ -1496,8 +1496,8 @@
       "expiry": "2026-12-08",
       "atm": "25,650",
       "lot_size": 65,
-      "compared_to": "2026-12-02 12:50:10",
-      "totals": "This interval  CE BUY 7,153 / WRITE 0   PE BUY 0 / WRITE 6,095  (lots)",
+      "compared_to": "2026-12-02 12:59:56",
+      "totals": "This interval  CE BUY 585 / WRITE 0   PE BUY 0 / WRITE 4,777  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -1505,31 +1505,31 @@
           "strike": "25,550",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-3,019",
+            "lots": "-822",
             "prem": "275.10",
-            "dprem": "+16.20"
+            "dprem": "+6.75"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-3,137",
+            "label": "WRITE",
+            "lots": "+16",
             "prem": "144.90",
-            "dprem": "-15.70"
+            "dprem": "-6.60"
           }
         },
         {
           "label": "ITM1",
           "strike": "25,600",
           "call": {
-            "label": "BUY",
-            "lots": "+2,088",
+            "label": "SHORT COVER",
+            "lots": "-2,493",
             "prem": "245.80",
-            "dprem": "+15.50"
+            "dprem": "+6.35"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+2,680",
+            "lots": "+2,817",
             "prem": "165.65",
-            "dprem": "-16.75"
+            "dprem": "-7.85"
           }
         },
         {
@@ -1537,15 +1537,15 @@
           "strike": "25,650",
           "call": {
             "label": "BUY",
-            "lots": "+5,065",
+            "lots": "+585",
             "prem": "218.05",
-            "dprem": "+13.55"
+            "dprem": "+5.70"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+3,415",
+            "lots": "+1,465",
             "prem": "188.75",
-            "dprem": "-17.70"
+            "dprem": "-8.00"
           }
         },
         {
@@ -1553,15 +1553,15 @@
           "strike": "25,700",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-1,184",
+            "lots": "-2,071",
             "prem": "193.00",
-            "dprem": "+13.05"
+            "dprem": "+4.95"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-204",
+            "label": "WRITE",
+            "lots": "+479",
             "prem": "213.30",
-            "dprem": "-19.40"
+            "dprem": "-8.80"
           }
         },
         {
@@ -1589,8 +1589,8 @@
       "expiry": "2026-12-08",
       "atm": "25,600",
       "lot_size": 65,
-      "compared_to": "2026-12-02 12:13:03",
-      "totals": "This interval  CE BUY 4,425 / WRITE 0   PE BUY 0 / WRITE 18,006  (lots)",
+      "compared_to": "2026-12-02 12:31:21",
+      "totals": "This interval  CE BUY 3,941 / WRITE 0   PE BUY 0 / WRITE 9,507  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -1598,15 +1598,15 @@
           "strike": "25,500",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-4,689",
+            "lots": "-4,565",
             "prem": "298.10",
-            "dprem": "+26.15"
+            "dprem": "+37.05"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+2,399",
+            "label": "LONG EXIT",
+            "lots": "-4,352",
             "prem": "132.05",
-            "dprem": "-19.10"
+            "dprem": "-29.70"
           }
         },
         {
@@ -1614,15 +1614,15 @@
           "strike": "25,550",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-7,183",
+            "lots": "-8,933",
             "prem": "268.35",
-            "dprem": "+24.80"
+            "dprem": "+34.25"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+3,216",
+            "label": "LONG EXIT",
+            "lots": "-4,309",
             "prem": "151.50",
-            "dprem": "-21.75"
+            "dprem": "-33.20"
           }
         },
         {
@@ -1630,15 +1630,15 @@
           "strike": "25,600",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-1,864",
+            "lots": "-1,678",
             "prem": "239.45",
-            "dprem": "+22.05"
+            "dprem": "+31.00"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+5,212",
+            "lots": "+3,957",
             "prem": "173.50",
-            "dprem": "-23.10"
+            "dprem": "-35.10"
           }
         },
         {
@@ -1646,15 +1646,15 @@
           "strike": "25,650",
           "call": {
             "label": "BUY",
-            "lots": "+4,425",
+            "lots": "+3,941",
             "prem": "212.35",
-            "dprem": "+19.95"
+            "dprem": "+28.30"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+7,179",
+            "lots": "+5,550",
             "prem": "196.75",
-            "dprem": "-24.95"
+            "dprem": "-38.25"
           }
         },
         {
@@ -1775,88 +1775,88 @@
       "expiry": "2026-12-08",
       "atm": "25,550",
       "lot_size": 65,
-      "compared_to": "2026-12-02 12:03:49",
-      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 0  (lots)",
+      "compared_to": "2026-12-02 12:13:03",
+      "totals": "This interval  CE BUY 0 / WRITE 79   PE BUY 7,637 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
           "label": "ITM2",
           "strike": "25,450",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+1,851",
+            "label": "WRITE",
+            "lots": "+79",
             "prem": "285.05",
-            "dprem": "+2.05"
+            "dprem": "-17.20"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-884",
+            "label": "BUY",
+            "lots": "+863",
             "prem": "148.70",
-            "dprem": "-4.40"
+            "dprem": "+16.70"
           }
         },
         {
           "label": "ITM1",
           "strike": "25,500",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+2,451",
+            "label": "LONG EXIT",
+            "lots": "-1,927",
             "prem": "255.75",
-            "dprem": "+1.40"
+            "dprem": "-16.20"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-1,918",
+            "label": "BUY",
+            "lots": "+1,433",
             "prem": "169.95",
-            "dprem": "-4.55"
+            "dprem": "+18.80"
           }
         },
         {
           "label": "ATM",
           "strike": "25,550",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+5,514",
+            "label": "LONG EXIT",
+            "lots": "-1,487",
             "prem": "228.80",
-            "dprem": "+1.75"
+            "dprem": "-14.75"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-1,907",
+            "label": "BUY",
+            "lots": "+2,166",
             "prem": "193.25",
-            "dprem": "-4.95"
+            "dprem": "+20.00"
           }
         },
         {
           "label": "OTM1",
           "strike": "25,600",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+6,644",
+            "label": "LONG EXIT",
+            "lots": "-1,590",
             "prem": "202.90",
-            "dprem": "+0.35"
+            "dprem": "-14.50"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-3,038",
+            "label": "BUY",
+            "lots": "+2,631",
             "prem": "217.85",
-            "dprem": "-4.85"
+            "dprem": "+21.25"
           }
         },
         {
           "label": "OTM2",
           "strike": "25,650",
           "call": {
-            "label": "OI BUILD",
-            "lots": "+781",
+            "label": "LONG EXIT",
+            "lots": "-651",
             "prem": "180.10",
-            "dprem": "+1.15"
+            "dprem": "-12.30"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-3,414",
+            "label": "BUY",
+            "lots": "+544",
             "prem": "244.45",
-            "dprem": "-5.45"
+            "dprem": "+22.75"
           }
         }
       ]
@@ -1868,8 +1868,8 @@
       "expiry": "2026-12-08",
       "atm": "25,550",
       "lot_size": 65,
-      "compared_to": "2026-12-02 11:22:47",
-      "totals": "This interval  CE BUY 0 / WRITE 26,426   PE BUY 0 / WRITE 24  (lots)",
+      "compared_to": "2026-12-02 11:46:13",
+      "totals": "This interval  CE BUY 0 / WRITE 30,604   PE BUY 0 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -1893,15 +1893,15 @@
           "strike": "25,500",
           "call": {
             "label": "WRITE",
-            "lots": "+4,278",
+            "lots": "+5,481",
             "prem": "271.95",
-            "dprem": "-6.15"
+            "dprem": "-16.65"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-5,343",
+            "label": "SHORT COVER",
+            "lots": "-4,274",
             "prem": "151.15",
-            "dprem": "-6.65"
+            "dprem": "+6.15"
           }
         },
         {
@@ -1909,15 +1909,15 @@
           "strike": "25,550",
           "call": {
             "label": "WRITE",
-            "lots": "+9,546",
+            "lots": "+11,595",
             "prem": "243.55",
-            "dprem": "-6.25"
+            "dprem": "-16.25"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+24",
+            "label": "SHORT COVER",
+            "lots": "-110",
             "prem": "173.25",
-            "dprem": "-6.70"
+            "dprem": "+7.35"
           }
         },
         {
@@ -1925,31 +1925,31 @@
           "strike": "25,600",
           "call": {
             "label": "WRITE",
-            "lots": "+12,008",
+            "lots": "+13,528",
             "prem": "217.40",
-            "dprem": "-5.60"
+            "dprem": "-15.10"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-2,581",
+            "label": "SHORT COVER",
+            "lots": "-7,597",
             "prem": "196.60",
-            "dprem": "-6.10"
+            "dprem": "+8.50"
           }
         },
         {
           "label": "OTM2",
           "strike": "25,650",
           "call": {
-            "label": "WRITE",
-            "lots": "+594",
+            "label": "LONG EXIT",
+            "lots": "-724",
             "prem": "192.40",
-            "dprem": "-5.75"
+            "dprem": "-13.90"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-2,626",
+            "label": "SHORT COVER",
+            "lots": "-7,853",
             "prem": "221.70",
-            "dprem": "-7.00"
+            "dprem": "+8.55"
           }
         }
       ]
@@ -2054,8 +2054,8 @@
       "expiry": "2026-12-08",
       "atm": "25,600",
       "lot_size": 65,
-      "compared_to": "2026-12-02 11:16:07",
-      "totals": "This interval  CE BUY 3,385 / WRITE 0   PE BUY 0 / WRITE 0  (lots)",
+      "compared_to": "2026-12-02 11:22:47",
+      "totals": "This interval  CE BUY 1,496 / WRITE 0   PE BUY 0 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -2063,31 +2063,31 @@
           "strike": "25,500",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-342",
+            "lots": "-294",
             "prem": "295.90",
-            "dprem": "+14.40"
+            "dprem": "+17.80"
           },
           "put": {
             "label": "LONG EXIT",
-            "lots": "-2,823",
+            "lots": "-2,811",
             "prem": "144.10",
-            "dprem": "-13.10"
+            "dprem": "-13.70"
           }
         },
         {
           "label": "ITM1",
           "strike": "25,550",
           "call": {
-            "label": "BUY",
-            "lots": "+43",
+            "label": "SHORT COVER",
+            "lots": "-225",
             "prem": "266.00",
-            "dprem": "+12.55"
+            "dprem": "+16.20"
           },
           "put": {
             "label": "LONG EXIT",
-            "lots": "-1,013",
+            "lots": "-1,124",
             "prem": "165.10",
-            "dprem": "-13.75"
+            "dprem": "-14.85"
           }
         },
         {
@@ -2095,15 +2095,15 @@
           "strike": "25,600",
           "call": {
             "label": "BUY",
-            "lots": "+3,096",
+            "lots": "+1,053",
             "prem": "239.00",
-            "dprem": "+12.45"
+            "dprem": "+16.00"
           },
           "put": {
             "label": "LONG EXIT",
-            "lots": "-678",
+            "lots": "-1,281",
             "prem": "187.30",
-            "dprem": "-14.50"
+            "dprem": "-15.40"
           }
         },
         {
@@ -2111,15 +2111,15 @@
           "strike": "25,650",
           "call": {
             "label": "BUY",
-            "lots": "+246",
+            "lots": "+443",
             "prem": "213.35",
-            "dprem": "+11.75"
+            "dprem": "+15.20"
           },
           "put": {
             "label": "LONG EXIT",
-            "lots": "-1,774",
+            "lots": "-545",
             "prem": "211.25",
-            "dprem": "-16.75"
+            "dprem": "-17.45"
           }
         },
         {
@@ -2127,15 +2127,15 @@
           "strike": "25,700",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-202",
+            "lots": "-67",
             "prem": "188.25",
-            "dprem": "+9.95"
+            "dprem": "+12.50"
           },
           "put": {
             "label": "LONG EXIT",
-            "lots": "-1,130",
+            "lots": "-960",
             "prem": "237.25",
-            "dprem": "-17.00"
+            "dprem": "-17.80"
           }
         }
       ]
@@ -19775,8 +19775,8 @@
       "expiry": "2026-12-03",
       "atm": "83,500",
       "lot_size": 20,
-      "compared_to": "2026-12-03 09:51:01",
-      "totals": "This interval  CE BUY 0 / WRITE 194,507   PE BUY 23,742 / WRITE 0  (lots)",
+      "compared_to": "2026-12-03 09:57:32",
+      "totals": "This interval  CE BUY 0 / WRITE 66,815   PE BUY 38,093 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -19799,16 +19799,16 @@
           "label": "ITM1",
           "strike": "83,400",
           "call": {
-            "label": "n/a",
-            "lots": null,
+            "label": "WRITE",
+            "lots": "+10,069",
             "prem": "256.00",
-            "dprem": null
+            "dprem": "-87.75"
           },
           "put": {
-            "label": "n/a",
-            "lots": null,
+            "label": "BUY",
+            "lots": "+24,545",
             "prem": "218.75",
-            "dprem": null
+            "dprem": "+50.75"
           }
         },
         {
@@ -19816,15 +19816,15 @@
           "strike": "83,500",
           "call": {
             "label": "WRITE",
-            "lots": "+71,178",
+            "lots": "+28,370",
             "prem": "208.70",
-            "dprem": "-93.15"
+            "dprem": "-75.30"
           },
           "put": {
             "label": "BUY",
-            "lots": "+14,625",
+            "lots": "+4,778",
             "prem": "272.85",
-            "dprem": "+67.30"
+            "dprem": "+62.85"
           }
         },
         {
@@ -19832,15 +19832,15 @@
           "strike": "83,600",
           "call": {
             "label": "WRITE",
-            "lots": "+84,691",
+            "lots": "+22,439",
             "prem": "165.75",
-            "dprem": "-82.65"
+            "dprem": "-65.80"
           },
           "put": {
             "label": "BUY",
-            "lots": "+9,117",
+            "lots": "+8,770",
             "prem": "331.25",
-            "dprem": "+75.60"
+            "dprem": "+69.45"
           }
         },
         {
@@ -19848,15 +19848,15 @@
           "strike": "83,700",
           "call": {
             "label": "WRITE",
-            "lots": "+38,638",
+            "lots": "+5,937",
             "prem": "132.55",
-            "dprem": "-68.10"
+            "dprem": "-52.80"
           },
           "put": {
             "label": "SHORT COVER",
-            "lots": "-47,691",
+            "lots": "-7,361",
             "prem": "397.65",
-            "dprem": "+88.65"
+            "dprem": "+80.05"
           }
         }
       ]
@@ -19868,72 +19868,72 @@
       "expiry": "2026-12-03",
       "atm": "83,600",
       "lot_size": 20,
-      "compared_to": "2026-12-02 15:43:49",
-      "totals": "This interval  CE BUY 0 / WRITE 266,606   PE BUY 0 / WRITE 289,433  (lots)",
+      "compared_to": "2026-12-03 09:35:10",
+      "totals": "This interval  CE BUY 0 / WRITE 87,879   PE BUY 0 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
           "label": "ITM2",
           "strike": "83,400",
           "call": {
-            "label": "LONG EXIT",
-            "lots": "-6,159",
+            "label": "n/a",
+            "lots": null,
             "prem": "343.75",
-            "dprem": "-52.95"
+            "dprem": null
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+37,407",
+            "label": "n/a",
+            "lots": null,
             "prem": "168.00",
-            "dprem": "-94.95"
+            "dprem": null
           }
         },
         {
           "label": "ITM1",
           "strike": "83,500",
           "call": {
-            "label": "WRITE",
-            "lots": "+24,929",
+            "label": "n/a",
+            "lots": null,
             "prem": "284.00",
-            "dprem": "-59.50"
+            "dprem": null
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+92,540",
+            "label": "n/a",
+            "lots": null,
             "prem": "210.00",
-            "dprem": "-101.60"
+            "dprem": null
           }
         },
         {
           "label": "ATM",
           "strike": "83,600",
           "call": {
-            "label": "WRITE",
-            "lots": "+56,256",
+            "label": "n/a",
+            "lots": null,
             "prem": "231.55",
-            "dprem": "-69.55"
+            "dprem": null
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+65,475",
+            "label": "n/a",
+            "lots": null,
             "prem": "261.80",
-            "dprem": "-102.25"
+            "dprem": null
           }
         },
         {
           "label": "OTM1",
           "strike": "83,700",
           "call": {
-            "label": "WRITE",
-            "lots": "+98,080",
+            "label": "n/a",
+            "lots": null,
             "prem": "185.35",
-            "dprem": "-73.60"
+            "dprem": null
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+51,145",
+            "label": "n/a",
+            "lots": null,
             "prem": "317.60",
-            "dprem": "-111.85"
+            "dprem": null
           }
         },
         {
@@ -19941,15 +19941,15 @@
           "strike": "83,800",
           "call": {
             "label": "WRITE",
-            "lots": "+87,341",
+            "lots": "+87,879",
             "prem": "151.50",
-            "dprem": "-70.65"
+            "dprem": "-173.80"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+42,866",
+            "label": "SHORT COVER",
+            "lots": "-34,208",
             "prem": "374.60",
-            "dprem": "-108.40"
+            "dprem": "+199.50"
           }
         }
       ]
@@ -20798,8 +20798,8 @@
       "expiry": "2026-12-03",
       "atm": "83,400",
       "lot_size": 20,
-      "compared_to": "2026-12-02 13:49:09",
-      "totals": "This interval  CE BUY 0 / WRITE 8,811   PE BUY 11,005 / WRITE 0  (lots)",
+      "compared_to": "2026-12-02 13:54:43",
+      "totals": "This interval  CE BUY 0 / WRITE 4,558   PE BUY 11,429 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -20823,15 +20823,15 @@
           "strike": "83,300",
           "call": {
             "label": "WRITE",
-            "lots": "+251",
+            "lots": "+186",
             "prem": "418.40",
-            "dprem": "-23.70"
+            "dprem": "-49.60"
           },
           "put": {
             "label": "BUY",
-            "lots": "+3,032",
+            "lots": "+1,543",
             "prem": "290.85",
-            "dprem": "+11.00"
+            "dprem": "+36.85"
           }
         },
         {
@@ -20839,15 +20839,15 @@
           "strike": "83,400",
           "call": {
             "label": "WRITE",
-            "lots": "+2,483",
+            "lots": "+1,525",
             "prem": "363.15",
-            "dprem": "-24.20"
+            "dprem": "-46.15"
           },
           "put": {
             "label": "BUY",
-            "lots": "+5,331",
+            "lots": "+6,164",
             "prem": "333.95",
-            "dprem": "+12.20"
+            "dprem": "+39.30"
           }
         },
         {
@@ -20855,15 +20855,15 @@
           "strike": "83,500",
           "call": {
             "label": "WRITE",
-            "lots": "+4,163",
+            "lots": "+2,767",
             "prem": "314.20",
-            "dprem": "-23.25"
+            "dprem": "-41.75"
           },
           "put": {
             "label": "BUY",
-            "lots": "+2,642",
+            "lots": "+2,971",
             "prem": "387.00",
-            "dprem": "+16.15"
+            "dprem": "+46.50"
           }
         },
         {
@@ -20871,15 +20871,15 @@
           "strike": "83,600",
           "call": {
             "label": "WRITE",
-            "lots": "+1,914",
+            "lots": "+80",
             "prem": "271.00",
-            "dprem": "-19.85"
+            "dprem": "-37.10"
           },
           "put": {
-            "label": "SHORT COVER",
-            "lots": "-1,644",
+            "label": "BUY",
+            "lots": "+751",
             "prem": "441.70",
-            "dprem": "+16.10"
+            "dprem": "+49.00"
           }
         }
       ]
@@ -20891,24 +20891,24 @@
       "expiry": "2026-12-03",
       "atm": "83,500",
       "lot_size": 20,
-      "compared_to": "2026-12-02 13:25:10",
-      "totals": "This interval  CE BUY 0 / WRITE 6,235   PE BUY 15,429 / WRITE 0  (lots)",
+      "compared_to": "2026-12-02 13:32:47",
+      "totals": "This interval  CE BUY 0 / WRITE 7,488   PE BUY 16,283 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
           "label": "ITM2",
           "strike": "83,300",
           "call": {
-            "label": "n/a",
-            "lots": null,
+            "label": "LONG EXIT",
+            "lots": "-2,789",
             "prem": "468.00",
-            "dprem": null
+            "dprem": "-84.75"
           },
           "put": {
-            "label": "n/a",
-            "lots": null,
+            "label": "BUY",
+            "lots": "+5,505",
             "prem": "254.00",
-            "dprem": null
+            "dprem": "+33.35"
           }
         },
         {
@@ -20916,15 +20916,15 @@
           "strike": "83,400",
           "call": {
             "label": "WRITE",
-            "lots": "+1,959",
+            "lots": "+3,678",
             "prem": "409.30",
-            "dprem": "-54.35"
+            "dprem": "-78.95"
           },
           "put": {
             "label": "BUY",
-            "lots": "+11,022",
+            "lots": "+10,778",
             "prem": "294.65",
-            "dprem": "+13.85"
+            "dprem": "+37.80"
           }
         },
         {
@@ -20932,15 +20932,15 @@
           "strike": "83,500",
           "call": {
             "label": "WRITE",
-            "lots": "+4,276",
+            "lots": "+3,810",
             "prem": "355.95",
-            "dprem": "-51.70"
+            "dprem": "-70.20"
           },
           "put": {
-            "label": "BUY",
-            "lots": "+4,407",
+            "label": "SHORT COVER",
+            "lots": "-4,559",
             "prem": "340.50",
-            "dprem": "+18.35"
+            "dprem": "+43.15"
           }
         },
         {
@@ -20948,15 +20948,15 @@
           "strike": "83,600",
           "call": {
             "label": "LONG EXIT",
-            "lots": "-11,529",
+            "lots": "-9,937",
             "prem": "308.10",
-            "dprem": "-50.15"
+            "dprem": "-67.40"
           },
           "put": {
             "label": "SHORT COVER",
-            "lots": "-2,458",
+            "lots": "-5,846",
             "prem": "392.70",
-            "dprem": "+20.75"
+            "dprem": "+50.85"
           }
         },
         {
@@ -20964,15 +20964,15 @@
           "strike": "83,700",
           "call": {
             "label": "LONG EXIT",
-            "lots": "-5,254",
+            "lots": "-4,300",
             "prem": "264.55",
-            "dprem": "-43.80"
+            "dprem": "-61.80"
           },
           "put": {
             "label": "SHORT COVER",
-            "lots": "-2,216",
+            "lots": "-2,029",
             "prem": "449.95",
-            "dprem": "+25.90"
+            "dprem": "+56.45"
           }
         }
       ]
@@ -20984,8 +20984,8 @@
       "expiry": "2026-12-03",
       "atm": "83,500",
       "lot_size": 20,
-      "compared_to": "2026-12-02 13:17:30",
-      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 37,633  (lots)",
+      "compared_to": "2026-12-02 13:25:10",
+      "totals": "This interval  CE BUY 466 / WRITE 0   PE BUY 0 / WRITE 12,598  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -21009,31 +21009,31 @@
           "strike": "83,400",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-6,890",
+            "lots": "-1,719",
             "prem": "488.25",
-            "dprem": "+12.20"
+            "dprem": "+24.60"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+5,701",
+            "lots": "+244",
             "prem": "256.85",
-            "dprem": "-25.10"
+            "dprem": "-23.95"
           }
         },
         {
           "label": "ATM",
           "strike": "83,500",
           "call": {
-            "label": "SHORT COVER",
-            "lots": "-11,771",
+            "label": "BUY",
+            "lots": "+466",
             "prem": "426.15",
-            "dprem": "+14.40"
+            "dprem": "+18.50"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+19,259",
+            "lots": "+8,966",
             "prem": "297.35",
-            "dprem": "-20.75"
+            "dprem": "-24.80"
           }
         },
         {
@@ -21041,15 +21041,15 @@
           "strike": "83,600",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-2,551",
+            "lots": "-1,592",
             "prem": "375.50",
-            "dprem": "+10.50"
+            "dprem": "+17.25"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+11,103",
+            "lots": "+3,388",
             "prem": "341.85",
-            "dprem": "-32.15"
+            "dprem": "-30.10"
           }
         },
         {
@@ -21057,15 +21057,15 @@
           "strike": "83,700",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-1,739",
+            "lots": "-954",
             "prem": "326.35",
-            "dprem": "+7.70"
+            "dprem": "+18.00"
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+1,570",
+            "label": "LONG EXIT",
+            "lots": "-187",
             "prem": "393.50",
-            "dprem": "-26.65"
+            "dprem": "-30.55"
           }
         }
       ]
@@ -21077,72 +21077,72 @@
       "expiry": "2026-12-03",
       "atm": "83,600",
       "lot_size": 20,
-      "compared_to": "2026-12-02 13:09:46",
-      "totals": "This interval  CE BUY 3,505 / WRITE 0   PE BUY 0 / WRITE 37,243  (lots)",
+      "compared_to": "2026-12-02 13:11:18",
+      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 37,243  (lots)",
       "baseline": false,
       "strikes": [
         {
           "label": "ITM2",
           "strike": "83,400",
           "call": {
-            "label": "SHORT COVER",
+            "label": "OI FALL",
             "lots": "-11,343",
             "prem": "463.65",
-            "dprem": "+13.65"
+            "dprem": "-3.00"
           },
           "put": {
             "label": "WRITE",
             "lots": "+5,085",
             "prem": "280.80",
-            "dprem": "-19.65"
+            "dprem": "-5.80"
           }
         },
         {
           "label": "ITM1",
           "strike": "83,500",
           "call": {
-            "label": "SHORT COVER",
+            "label": "OI FALL",
             "lots": "-23,442",
             "prem": "407.65",
-            "dprem": "+10.70"
+            "dprem": "-4.60"
           },
           "put": {
             "label": "WRITE",
             "lots": "+15,769",
             "prem": "322.15",
-            "dprem": "-24.50"
+            "dprem": "-9.00"
           }
         },
         {
           "label": "ATM",
           "strike": "83,600",
           "call": {
-            "label": "BUY",
+            "label": "OI BUILD",
             "lots": "+3,505",
             "prem": "358.25",
-            "dprem": "+11.75"
+            "dprem": "-1.30"
           },
           "put": {
             "label": "WRITE",
             "lots": "+12,658",
             "prem": "371.95",
-            "dprem": "-24.95"
+            "dprem": "-8.45"
           }
         },
         {
           "label": "OTM1",
           "strike": "83,700",
           "call": {
-            "label": "SHORT COVER",
+            "label": "LONG EXIT",
             "lots": "-3,094",
             "prem": "308.35",
-            "dprem": "+5.10"
+            "dprem": "-6.35"
           },
           "put": {
             "label": "WRITE",
             "lots": "+3,731",
             "prem": "424.05",
-            "dprem": "-27.45"
+            "dprem": "-9.15"
           }
         },
         {
@@ -21170,8 +21170,8 @@
       "expiry": "2026-12-03",
       "atm": "83,500",
       "lot_size": 20,
-      "compared_to": "2026-12-02 12:51:37",
-      "totals": "This interval  CE BUY 29,199 / WRITE 0   PE BUY 0 / WRITE 34,613  (lots)",
+      "compared_to": "2026-12-02 12:53:35",
+      "totals": "This interval  CE BUY 16,438 / WRITE 0   PE BUY 0 / WRITE 30,368  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -21179,15 +21179,15 @@
           "strike": "83,300",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-2,923",
+            "lots": "-2,758",
             "prem": "528.55",
-            "dprem": "+13.55"
+            "dprem": "+35.95"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+1,716",
+            "lots": "+2,085",
             "prem": "248.10",
-            "dprem": "-18.05"
+            "dprem": "-35.90"
           }
         },
         {
@@ -21195,15 +21195,15 @@
           "strike": "83,400",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-329",
+            "lots": "-1,649",
             "prem": "466.65",
-            "dprem": "+8.55"
+            "dprem": "+30.05"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+6,924",
+            "lots": "+5,892",
             "prem": "286.60",
-            "dprem": "-18.85"
+            "dprem": "-39.70"
           }
         },
         {
@@ -21211,15 +21211,15 @@
           "strike": "83,500",
           "call": {
             "label": "BUY",
-            "lots": "+12,344",
+            "lots": "+8,978",
             "prem": "412.25",
-            "dprem": "+8.35"
+            "dprem": "+27.60"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+19,007",
+            "lots": "+16,528",
             "prem": "331.15",
-            "dprem": "-23.60"
+            "dprem": "-43.35"
           }
         },
         {
@@ -21227,31 +21227,31 @@
           "strike": "83,600",
           "call": {
             "label": "BUY",
-            "lots": "+10,035",
+            "lots": "+7,460",
             "prem": "359.55",
-            "dprem": "+7.05"
+            "dprem": "+21.50"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+6,656",
+            "lots": "+5,863",
             "prem": "380.40",
-            "dprem": "-24.80"
+            "dprem": "-45.90"
           }
         },
         {
           "label": "OTM2",
           "strike": "83,700",
           "call": {
-            "label": "BUY",
-            "lots": "+6,820",
+            "label": "n/a",
+            "lots": null,
             "prem": "314.70",
-            "dprem": "+6.05"
+            "dprem": null
           },
           "put": {
-            "label": "WRITE",
-            "lots": "+310",
+            "label": "n/a",
+            "lots": null,
             "prem": "433.20",
-            "dprem": "-28.00"
+            "dprem": null
           }
         }
       ]
@@ -21263,8 +21263,8 @@
       "expiry": "2026-12-03",
       "atm": "83,400",
       "lot_size": 20,
-      "compared_to": "2026-12-02 12:17:24",
-      "totals": "This interval  CE BUY 420 / WRITE 0   PE BUY 0 / WRITE 56,694  (lots)",
+      "compared_to": "2026-12-02 12:31:35",
+      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 48,486  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -21272,15 +21272,15 @@
           "strike": "83,200",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-9,100",
+            "lots": "-13,059",
             "prem": "554.50",
-            "dprem": "+116.40"
+            "dprem": "+110.40"
           },
           "put": {
             "label": "LONG EXIT",
-            "lots": "-4,811",
+            "lots": "-9,766",
             "prem": "244.00",
-            "dprem": "-84.15"
+            "dprem": "-75.35"
           }
         },
         {
@@ -21288,15 +21288,15 @@
           "strike": "83,300",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-15,225",
+            "lots": "-22,476",
             "prem": "492.60",
-            "dprem": "+105.70"
+            "dprem": "+101.95"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+8,428",
+            "lots": "+2,921",
             "prem": "284.00",
-            "dprem": "-91.45"
+            "dprem": "-82.30"
           }
         },
         {
@@ -21304,31 +21304,31 @@
           "strike": "83,400",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-6,491",
+            "lots": "-14,327",
             "prem": "436.60",
-            "dprem": "+97.55"
+            "dprem": "+93.40"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+21,843",
+            "lots": "+20,555",
             "prem": "326.30",
-            "dprem": "-102.60"
+            "dprem": "-91.15"
           }
         },
         {
           "label": "OTM1",
           "strike": "83,500",
           "call": {
-            "label": "BUY",
-            "lots": "+420",
+            "label": "SHORT COVER",
+            "lots": "-5,467",
             "prem": "384.65",
-            "dprem": "+87.30"
+            "dprem": "+83.95"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+26,423",
+            "lots": "+25,010",
             "prem": "374.50",
-            "dprem": "-111.55"
+            "dprem": "-99.75"
           }
         },
         {
@@ -21356,8 +21356,8 @@
       "expiry": "2026-12-03",
       "atm": "83,300",
       "lot_size": 20,
-      "compared_to": "2026-12-02 12:17:01",
-      "totals": "This interval  CE BUY 6,218 / WRITE 0   PE BUY 0 / WRITE 32,161  (lots)",
+      "compared_to": "2026-12-02 12:17:24",
+      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 16,206  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -21365,15 +21365,15 @@
           "strike": "83,100",
           "call": {
             "label": "OI BUILD",
-            "lots": "+382",
+            "lots": "+10",
             "prem": "499.65",
-            "dprem": "+6.20"
+            "dprem": "+3.90"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+7,723",
+            "lots": "+3,043",
             "prem": "276.35",
-            "dprem": "-10.00"
+            "dprem": "-7.65"
           }
         },
         {
@@ -21381,15 +21381,15 @@
           "strike": "83,200",
           "call": {
             "label": "OI BUILD",
-            "lots": "+4,477",
+            "lots": "+3,959",
             "prem": "444.10",
-            "dprem": "+6.40"
+            "dprem": "+6.00"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+11,064",
+            "lots": "+4,955",
             "prem": "319.35",
-            "dprem": "-10.30"
+            "dprem": "-8.80"
           }
         },
         {
@@ -21397,15 +21397,15 @@
           "strike": "83,300",
           "call": {
             "label": "OI BUILD",
-            "lots": "+8,574",
+            "lots": "+7,251",
             "prem": "390.65",
-            "dprem": "+4.75"
+            "dprem": "+3.75"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+10,453",
+            "lots": "+5,507",
             "prem": "366.30",
-            "dprem": "-12.35"
+            "dprem": "-9.15"
           }
         },
         {
@@ -21413,31 +21413,31 @@
           "strike": "83,400",
           "call": {
             "label": "OI BUILD",
-            "lots": "+8,844",
+            "lots": "+7,836",
             "prem": "343.20",
             "dprem": "+4.15"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+1,378",
+            "lots": "+1,288",
             "prem": "417.45",
-            "dprem": "-14.45"
+            "dprem": "-11.45"
           }
         },
         {
           "label": "OTM2",
           "strike": "83,500",
           "call": {
-            "label": "BUY",
-            "lots": "+6,218",
+            "label": "OI BUILD",
+            "lots": "+5,887",
             "prem": "300.70",
-            "dprem": "+4.75"
+            "dprem": "+3.35"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+1,543",
+            "lots": "+1,413",
             "prem": "474.25",
-            "dprem": "-16.65"
+            "dprem": "-11.80"
           }
         }
       ]
@@ -21542,8 +21542,8 @@
       "expiry": "2026-12-03",
       "atm": "83,200",
       "lot_size": 20,
-      "compared_to": "2026-12-02 11:23:01",
-      "totals": "This interval  CE BUY 0 / WRITE 40,915   PE BUY 3,979 / WRITE 0  (lots)",
+      "compared_to": "2026-12-02 11:47:35",
+      "totals": "This interval  CE BUY 0 / WRITE 52,048   PE BUY 0 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -21583,15 +21583,15 @@
           "strike": "83,200",
           "call": {
             "label": "WRITE",
-            "lots": "+13,734",
+            "lots": "+16,865",
             "prem": "410.75",
-            "dprem": "-102.45"
+            "dprem": "-88.15"
           },
           "put": {
-            "label": "BUY",
-            "lots": "+3,979",
+            "label": "SHORT COVER",
+            "lots": "-416",
             "prem": "360.85",
-            "dprem": "+51.40"
+            "dprem": "+55.85"
           }
         },
         {
@@ -21599,15 +21599,15 @@
           "strike": "83,300",
           "call": {
             "label": "WRITE",
-            "lots": "+19,016",
+            "lots": "+24,166",
             "prem": "361.65",
-            "dprem": "-95.70"
+            "dprem": "-80.90"
           },
           "put": {
             "label": "SHORT COVER",
-            "lots": "-3,033",
+            "lots": "-5,430",
             "prem": "409.85",
-            "dprem": "+55.30"
+            "dprem": "+61.70"
           }
         },
         {
@@ -21615,15 +21615,15 @@
           "strike": "83,400",
           "call": {
             "label": "WRITE",
-            "lots": "+8,165",
+            "lots": "+11,017",
             "prem": "318.20",
-            "dprem": "-87.25"
+            "dprem": "-72.00"
           },
           "put": {
             "label": "SHORT COVER",
-            "lots": "-8,673",
+            "lots": "-22,272",
             "prem": "465.05",
-            "dprem": "+62.40"
+            "dprem": "+69.35"
           }
         }
       ]
@@ -21728,8 +21728,8 @@
       "expiry": "2026-12-03",
       "atm": "83,500",
       "lot_size": 20,
-      "compared_to": "2026-12-02 11:18:58",
-      "totals": "This interval  CE BUY 12,584 / WRITE 0   PE BUY 0 / WRITE 10,652  (lots)",
+      "compared_to": "2026-12-02 11:23:01",
+      "totals": "This interval  CE BUY 10,004 / WRITE 0   PE BUY 0 / WRITE 11,399  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -21737,15 +21737,15 @@
           "strike": "83,300",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-4,706",
+            "lots": "-2,819",
             "prem": "510.00",
-            "dprem": "+55.55"
+            "dprem": "+52.65"
           },
           "put": {
             "label": "LONG EXIT",
-            "lots": "-5,186",
+            "lots": "-1,724",
             "prem": "304.60",
-            "dprem": "-44.10"
+            "dprem": "-49.95"
           }
         },
         {
@@ -21753,15 +21753,15 @@
           "strike": "83,400",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-2,197",
+            "lots": "-2,154",
             "prem": "457.90",
-            "dprem": "+54.55"
+            "dprem": "+52.45"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+3,964",
+            "lots": "+3,716",
             "prem": "346.65",
-            "dprem": "-49.45"
+            "dprem": "-56.00"
           }
         },
         {
@@ -21769,15 +21769,15 @@
           "strike": "83,500",
           "call": {
             "label": "BUY",
-            "lots": "+12,584",
+            "lots": "+10,004",
             "prem": "404.95",
-            "dprem": "+49.35"
+            "dprem": "+46.35"
           },
           "put": {
             "label": "WRITE",
-            "lots": "+6,688",
+            "lots": "+7,570",
             "prem": "398.15",
-            "dprem": "-49.95"
+            "dprem": "-56.85"
           }
         },
         {
@@ -21785,15 +21785,15 @@
           "strike": "83,600",
           "call": {
             "label": "SHORT COVER",
-            "lots": "-3,378",
+            "lots": "-3,455",
             "prem": "355.60",
-            "dprem": "+44.45"
+            "dprem": "+41.00"
           },
           "put": {
-            "label": "LONG EXIT",
-            "lots": "-966",
+            "label": "WRITE",
+            "lots": "+113",
             "prem": "449.95",
-            "dprem": "-55.45"
+            "dprem": "-60.90"
           }
         },
         {
@@ -21821,8 +21821,8 @@
       "expiry": "2026-12-03",
       "atm": "83,400",
       "lot_size": 20,
-      "compared_to": "2026-12-02 11:06:42",
-      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 8,598 / WRITE 0  (lots)",
+      "compared_to": "2026-12-02 11:08:13",
+      "totals": "This interval  CE BUY 0 / WRITE 0   PE BUY 0 / WRITE 0  (lots)",
       "baseline": false,
       "strikes": [
         {
@@ -21830,15 +21830,15 @@
           "strike": "83,200",
           "call": {
             "label": "OI FALL",
-            "lots": "-976",
+            "lots": "-139",
             "prem": "513.20",
-            "dprem": "+0.25"
+            "dprem": "+2.40"
           },
           "put": {
-            "label": "BUY",
-            "lots": "+4,534",
+            "label": "OI BUILD",
+            "lots": "+1,561",
             "prem": "309.45",
-            "dprem": "+4.65"
+            "dprem": "-0.55"
           }
         },
         {
@@ -21846,15 +21846,15 @@
           "strike": "83,300",
           "call": {
             "label": "OI FALL",
-            "lots": "-5,191",
+            "lots": "-4,514",
             "prem": "457.35",
-            "dprem": "-1.95"
+            "dprem": "+3.95"
           },
           "put": {
-            "label": "BUY",
-            "lots": "+3,181",
+            "label": "OI BUILD",
+            "lots": "+1,327",
             "prem": "354.55",
-            "dprem": "+5.50"
+            "dprem": "-0.20"
           }
         },
         {
@@ -21862,15 +21862,15 @@
           "strike": "83,400",
           "call": {
             "label": "OI BUILD",
-            "lots": "+5,490",
+            "lots": "+3,907",
             "prem": "405.45",
-            "dprem": "+2.55"
+            "dprem": "+2.10"
           },
           "put": {
             "label": "OI BUILD",
-            "lots": "+17,552",
+            "lots": "+12,965",
             "prem": "402.65",
-            "dprem": "+4.75"
+            "dprem": "-0.20"
           }
         },
         {
@@ -21878,15 +21878,15 @@
           "strike": "83,500",
           "call": {
             "label": "OI BUILD",
-            "lots": "+6,949",
+            "lots": "+3,512",
             "prem": "358.60",
-            "dprem": "+2.25"
+            "dprem": "+2.70"
           },
           "put": {
             "label": "OI BUILD",
-            "lots": "+7,465",
+            "lots": "+4,264",
             "prem": "455.00",
-            "dprem": "+3.65"
+            "dprem": "-1.20"
           }
         },
         {
@@ -21894,15 +21894,15 @@
           "strike": "83,600",
           "call": {
             "label": "OI FALL",
-            "lots": "-1,454",
+            "lots": "-1,773",
             "prem": "314.60",
-            "dprem": "+2.70"
+            "dprem": "+2.00"
           },
           "put": {
-            "label": "BUY",
-            "lots": "+883",
+            "label": "OI BUILD",
+            "lots": "+644",
             "prem": "510.85",
-            "dprem": "+8.20"
+            "dprem": "-2.65"
           }
         }
       ]
@@ -39258,6 +39258,18 @@
   "nifty_fut": [
     {
       "day": "2026-12-03",
+      "clock": "10:30",
+      "saved_at": "2026-12-03 10:31:16",
+      "contract": "NIFTY29DEC26FUT",
+      "expiry": "2026-12-29",
+      "label": "NEW SELLING",
+      "lots": "279 lots",
+      "since": "2026-12-03 10:15:59",
+      "price": "Price 25,750.00 \u2192 25,745.00  (-5.00)",
+      "oi": "Open interest 186,190 \u2192 186,469 lots"
+    },
+    {
+      "day": "2026-12-03",
       "clock": "10:15",
       "saved_at": "2026-12-03 10:15:59",
       "contract": "NIFTY29DEC26FUT",
@@ -41202,6 +41214,18 @@
     }
   ],
   "sensex_fut": [
+    {
+      "day": "2026-12-03",
+      "clock": "10:30",
+      "saved_at": "2026-12-03 10:31:16",
+      "contract": "SENSEX26DECFUT",
+      "expiry": "2026-12-31",
+      "label": "NEW BUYING",
+      "lots": "4 lots",
+      "since": "2026-12-03 10:16:00",
+      "price": "Price 84,005.55 \u2192 84,008.20  (+2.65)",
+      "oi": "Open interest 1,933 \u2192 1,937 lots"
+    },
     {
       "day": "2026-12-03",
       "clock": "10:15",
