@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 13:11 IST",
+  "generated_at": "2026-12-04 13:15 IST",
   "nifty_oi": [
     {
       "day": "2026-12-04",
@@ -48816,6 +48816,18 @@
   "nifty_fut": [
     {
       "day": "2026-12-04",
+      "clock": "13:15",
+      "saved_at": "2026-12-04 13:15:53",
+      "contract": "NIFTY29DEC26FUT",
+      "expiry": "2026-12-29",
+      "label": "NEW BUYING",
+      "lots": "145 lots",
+      "since": "2026-12-04 13:01:05",
+      "price": "Price 25,831.00 \u2192 25,867.60  (+36.60)",
+      "oi": "Open interest 192,032 \u2192 192,177 lots"
+    },
+    {
+      "day": "2026-12-04",
       "clock": "13:00",
       "saved_at": "2026-12-04 13:01:05",
       "contract": "NIFTY29DEC26FUT",
@@ -51192,6 +51204,18 @@
     }
   ],
   "sensex_fut": [
+    {
+      "day": "2026-12-04",
+      "clock": "13:15",
+      "saved_at": "2026-12-04 13:15:54",
+      "contract": "SENSEX26DECFUT",
+      "expiry": "2026-12-31",
+      "label": "NEW BUYING",
+      "lots": "2 lots",
+      "since": "2026-12-04 13:01:05",
+      "price": "Price 84,274.70 \u2192 84,437.30  (+162.60)",
+      "oi": "Open interest 1,653 \u2192 1,655 lots"
+    },
     {
       "day": "2026-12-04",
       "clock": "13:00",
@@ -54649,5 +54673,32 @@
       "summary": "No position. BankNifty 64.4% is outside base 20/80 and filler 25/75. Sensex 45.8% is outside base 20/80 and filler 25/75. Nifty 71.2% is outside base 10/90 and filler 25/75."
     }
   },
-  "fut_days": []
+  "fut_days": [
+    {
+      "name": "NIFTY",
+      "day": "2026-12-03",
+      "label": "SHORT BUILDUP",
+      "lines": [
+        "NIFTY FUT DAY \u2014 03 Dec 2026 18:19",
+        "NIFTY29DEC26FUT  expiry 2026-12-29",
+        "2026-12-03 09:31:15 \u2192 2026-12-03 15:31:14  SHORT BUILDUP",
+        "Lots 183,750 \u2192 188,051  (+4,301, +2.34%)",
+        "Price 25,909.40 \u2192 25,772.00  (-137.40)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    },
+    {
+      "name": "SENSEX",
+      "day": "2026-12-03",
+      "label": "SHORT BUILDUP",
+      "lines": [
+        "SENSEX FUT DAY \u2014 03 Dec 2026 18:19",
+        "SENSEX26DECFUT  expiry 2026-12-31",
+        "2026-12-03 09:31:16 \u2192 2026-12-03 15:31:15  SHORT BUILDUP",
+        "Lots 1,786 \u2192 1,832  (+46, +2.58%)",
+        "Price 84,573.90 \u2192 84,040.00  (-533.90)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    }
+  ]
 }
