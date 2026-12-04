@@ -1,6 +1,99 @@
 {
-  "generated_at": "2026-12-04 13:15 IST",
+  "generated_at": "2026-12-04 13:17 IST",
   "nifty_oi": [
+    {
+      "day": "2026-12-04",
+      "clock": "13:15",
+      "saved_at": "2026-12-04 13:16:25",
+      "expiry": "2026-12-08",
+      "atm": "25,750",
+      "lot_size": 65,
+      "compared_to": "2026-12-04 13:10:56",
+      "totals": "This interval  CE BUY 4,368 / WRITE 0   PE BUY 0 / WRITE 0  (lots)",
+      "baseline": false,
+      "strikes": [
+        {
+          "label": "ITM2",
+          "strike": "25,650",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-4,528",
+            "prem": "217.55",
+            "dprem": "+7.85"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-5,185",
+            "prem": "95.10",
+            "dprem": "-4.35"
+          }
+        },
+        {
+          "label": "ITM1",
+          "strike": "25,700",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-3,369",
+            "prem": "186.55",
+            "dprem": "+7.55"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-7,855",
+            "prem": "114.15",
+            "dprem": "-5.15"
+          }
+        },
+        {
+          "label": "ATM",
+          "strike": "25,750",
+          "call": {
+            "label": "BUY",
+            "lots": "+989",
+            "prem": "158.15",
+            "dprem": "+6.75"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-118",
+            "prem": "135.45",
+            "dprem": "-5.90"
+          }
+        },
+        {
+          "label": "OTM1",
+          "strike": "25,800",
+          "call": {
+            "label": "BUY",
+            "lots": "+3,379",
+            "prem": "132.60",
+            "dprem": "+5.90"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-83",
+            "prem": "160.05",
+            "dprem": "-6.40"
+          }
+        },
+        {
+          "label": "OTM2",
+          "strike": "25,850",
+          "call": {
+            "label": "n/a",
+            "lots": null,
+            "prem": "109.50",
+            "dprem": null
+          },
+          "put": {
+            "label": "n/a",
+            "lots": null,
+            "prem": "187.80",
+            "dprem": null
+          }
+        }
+      ]
+    },
     {
       "day": "2026-12-04",
       "clock": "13:00",
@@ -24675,6 +24768,99 @@
     }
   ],
   "sensex_oi": [
+    {
+      "day": "2026-12-04",
+      "clock": "13:15",
+      "saved_at": "2026-12-04 13:17:00",
+      "expiry": "2026-12-10",
+      "atm": "83,900",
+      "lot_size": 20,
+      "compared_to": "2026-12-04 13:11:12",
+      "totals": "This interval  CE BUY 43 / WRITE 0   PE BUY 0 / WRITE 99  (lots)",
+      "baseline": false,
+      "strikes": [
+        {
+          "label": "ITM2",
+          "strike": "83,700",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-364",
+            "prem": "898.55",
+            "dprem": "+27.60"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-223",
+            "prem": "500.25",
+            "dprem": "-17.50"
+          }
+        },
+        {
+          "label": "ITM1",
+          "strike": "83,800",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-596",
+            "prem": "837.60",
+            "dprem": "+23.40"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-672",
+            "prem": "538.75",
+            "dprem": "-20.30"
+          }
+        },
+        {
+          "label": "ATM",
+          "strike": "83,900",
+          "call": {
+            "label": "BUY",
+            "lots": "+43",
+            "prem": "783.30",
+            "dprem": "+27.00"
+          },
+          "put": {
+            "label": "WRITE",
+            "lots": "+99",
+            "prem": "582.80",
+            "dprem": "-18.70"
+          }
+        },
+        {
+          "label": "OTM1",
+          "strike": "84,000",
+          "call": {
+            "label": "SHORT COVER",
+            "lots": "-1,037",
+            "prem": "729.45",
+            "dprem": "+25.40"
+          },
+          "put": {
+            "label": "LONG EXIT",
+            "lots": "-110",
+            "prem": "627.25",
+            "dprem": "-20.15"
+          }
+        },
+        {
+          "label": "OTM2",
+          "strike": "84,100",
+          "call": {
+            "label": "n/a",
+            "lots": null,
+            "prem": "676.30",
+            "dprem": null
+          },
+          "put": {
+            "label": "n/a",
+            "lots": null,
+            "prem": "674.40",
+            "dprem": null
+          }
+        }
+      ]
+    },
     {
       "day": "2026-12-04",
       "clock": "13:00",
@@ -54673,32 +54859,5 @@
       "summary": "No position. BankNifty 64.4% is outside base 20/80 and filler 25/75. Sensex 45.8% is outside base 20/80 and filler 25/75. Nifty 71.2% is outside base 10/90 and filler 25/75."
     }
   },
-  "fut_days": [
-    {
-      "name": "NIFTY",
-      "day": "2026-12-03",
-      "label": "SHORT BUILDUP",
-      "lines": [
-        "NIFTY FUT DAY \u2014 03 Dec 2026 18:19",
-        "NIFTY29DEC26FUT  expiry 2026-12-29",
-        "2026-12-03 09:31:15 \u2192 2026-12-03 15:31:14  SHORT BUILDUP",
-        "Lots 183,750 \u2192 188,051  (+4,301, +2.34%)",
-        "Price 25,909.40 \u2192 25,772.00  (-137.40)",
-        "Whole session. Futures price and futures open interest."
-      ]
-    },
-    {
-      "name": "SENSEX",
-      "day": "2026-12-03",
-      "label": "SHORT BUILDUP",
-      "lines": [
-        "SENSEX FUT DAY \u2014 03 Dec 2026 18:19",
-        "SENSEX26DECFUT  expiry 2026-12-31",
-        "2026-12-03 09:31:16 \u2192 2026-12-03 15:31:15  SHORT BUILDUP",
-        "Lots 1,786 \u2192 1,832  (+46, +2.58%)",
-        "Price 84,573.90 \u2192 84,040.00  (-533.90)",
-        "Whole session. Futures price and futures open interest."
-      ]
-    }
-  ]
+  "fut_days": []
 }
