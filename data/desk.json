@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 14:46 IST",
+  "generated_at": "2026-12-04 15:01 IST",
   "nifty_oi": [
     {
       "day": "2026-12-04",
@@ -50118,6 +50118,18 @@
   "nifty_fut": [
     {
       "day": "2026-12-04",
+      "clock": "15:00",
+      "saved_at": "2026-12-04 15:01:08",
+      "contract": "NIFTY29DEC26FUT",
+      "expiry": "2026-12-29",
+      "label": "NEW BUYING",
+      "lots": "835 lots",
+      "since": "2026-12-04 14:45:57",
+      "price": "Price 25,855.60 \u2192 25,865.00  (+9.40)",
+      "oi": "Open interest 193,738 \u2192 194,573 lots"
+    },
+    {
+      "day": "2026-12-04",
       "clock": "14:45",
       "saved_at": "2026-12-04 14:45:57",
       "contract": "NIFTY29DEC26FUT",
@@ -52566,6 +52578,18 @@
     }
   ],
   "sensex_fut": [
+    {
+      "day": "2026-12-04",
+      "clock": "15:00",
+      "saved_at": "2026-12-04 15:01:08",
+      "contract": "SENSEX26DECFUT",
+      "expiry": "2026-12-31",
+      "label": "LONG EXIT",
+      "lots": "1 lots",
+      "since": "2026-12-04 14:45:58",
+      "price": "Price 84,423.75 \u2192 84,406.15  (-17.60)",
+      "oi": "Open interest 1,658 \u2192 1,657 lots"
+    },
     {
       "day": "2026-12-04",
       "clock": "14:45",
@@ -56096,6 +56120,32 @@
     }
   },
   "fut_days": [
+    {
+      "name": "NIFTY",
+      "day": "2026-12-04",
+      "label": "LONG BUILDUP",
+      "lines": [
+        "NIFTY FUT DAY \u2014 04 Dec 2026 15:01",
+        "NIFTY29DEC26FUT  expiry 2026-12-29",
+        "2026-12-04 10:26:38 \u2192 2026-12-04 15:01:08  LONG BUILDUP",
+        "Lots 189,801 \u2192 194,573  (+4,772, +2.51%)",
+        "Price 25,763.00 \u2192 25,865.00  (+102.00)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    },
+    {
+      "name": "SENSEX",
+      "day": "2026-12-04",
+      "label": "SHORT COVERING",
+      "lines": [
+        "SENSEX FUT DAY \u2014 04 Dec 2026 15:01",
+        "SENSEX26DECFUT  expiry 2026-12-31",
+        "2026-12-04 10:26:39 \u2192 2026-12-04 15:01:08  SHORT COVERING",
+        "Lots 1,782 \u2192 1,657  (-125, -7.01%)",
+        "Price 84,100.00 \u2192 84,406.15  (+306.15)",
+        "Whole session. Futures price and futures open interest."
+      ]
+    },
     {
       "name": "NIFTY",
       "day": "2026-12-03",
